@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>张俊森 | Junsen Zhang</title>
+  <meta name="description" content="张俊森（Junsen Zhang）个人主页 — 具身智能、双臂 VLA 策略、世界动作模型与真机强化学习。" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2324549c'/%3E%3Ctext x='16' y='21' font-family='monospace' font-size='14' font-weight='bold' text-anchor='middle' fill='white'%3EJZ%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <header class="top" id="top">
+    <nav class="wrap nav" aria-label="Primary Navigation">
+      <div class="nav-links">
+        <a href="#demos" data-nav="demos">真机演示</a>
+        <a href="#publications" data-nav="pubs">学术论文</a>
+        <a href="#work" data-nav="work">代表工作</a>
+        <a href="#experience" data-nav="exp">经历</a>
+      </div>
+      <div class="nav-tools">
+        <a href="assets/Junsen_Zhang_Resume.pdf" target="_blank" rel="noopener noreferrer" id="nav-resume">简历 PDF</a>
+        <span class="sep">·</span>
+        <button type="button" id="lang-toggle" aria-label="Switch Language">EN</button>
+        <span class="sep">·</span>
+        <button type="button" id="theme-toggle" aria-label="Toggle Theme">Dark</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="wrap about" id="about">
+      <h1 class="page-title" id="hero-name"></h1>
+      <div class="bio" id="hero-bio"></div>
+      <div class="profile-links" id="profile-links"></div>
+    </section>
+
+    <section class="wrap section" id="demos">
+      <h2 id="sec-demos-title">真机演示</h2>
+      <div class="grid3" id="demo-grid"></div>
+    </section>
+
+    <section class="wrap section" id="publications">
+      <h2 id="sec-pub-title">学术论文</h2>
+      <ol class="pubs" id="pub-list"></ol>
+    </section>
+
+    <section class="wrap section" id="work">
+      <h2 id="sec-work-title">代表工作</h2>
+      <div class="work-grid" id="work-grid"></div>
+    </section>
+
+    <section class="wrap section" id="experience">
+      <h2 id="sec-exp-title">教育与经历</h2>
+      <ul class="exp-list" id="exp-list"></ul>
+    </section>
+  </main>
+
+  <div class="modal-backdrop hidden" id="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h3 class="modal-title" id="modal-title"></h3>
+          <p class="modal-subtitle" id="modal-subtitle"></p>
+        </div>
+        <button class="modal-close" id="modal-close" type="button" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-media" id="modal-media"></div>
+    </div>
+  </div>
+
+  <script src="data/site-data.js"></script>
+  <script src="scripts/app.js"></script>
+</body>
+</html>
