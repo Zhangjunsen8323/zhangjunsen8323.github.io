@@ -4,7 +4,7 @@ window.SITE_DATA = {
     heroName: { zh: "张俊森 <span class=\"hero-en\">Junsen Zhang</span>", en: "Junsen Zhang <span class=\"hero-zh\">张俊森</span>" },
     email: "22671110@zju.edu.cn",
     wechat: "Sen18650538323",
-    resumePdf: "assets/Junsen_Zhang_Resume.pdf?v=20261203a",
+    resumePdf: "assets/Junsen_Zhang_Resume.pdf?v=20261203e",
     bio: {
       zh: [
         "我目前是浙江大学结构工程专业硕士生，研究兴趣聚焦于具身智能、双臂视觉-语言-动作模型（VLA）架构、轻量化世界动作模型（WAM）以及面向真实机器人系统的离线与在线强化学习后训练。",
@@ -114,8 +114,8 @@ window.SITE_DATA = {
         en: "Unified Bimanual VLA Architecture & Post-Training"
       },
       desc: {
-        zh: "定位 FLOWER 双流跨臂门控塌缩掉点（50.15%→47.46%），基于共享 VLM + Flow Matching 将 14D 动作拆为左右臂独立 Token（7+7）并设计对称块因果掩码，经 5 档粒度-算力消融将 RoboTwin 提至 62.70%；解冻 VLM 全量微调迁移至多基座，使 π0.5 由 58.35% 提至 67.37% 并夺得 RoboDojo 泛化基准第一；拓展双流跨臂 DINOv2+DiT，真机柔性/刚性物体分拣达 90.0% / 83.8%。",
-        en: "Diagnosed cross-arm gating collapse in FLOWER (50.15%→47.46%) and restructured a shared VLM + Flow Matching backbone with split left/right arm tokens (7+7) and symmetric block-causal masking, reaching 62.70% on RoboTwin via 5-granularity FLOPs ablations. Full VLM fine-tuning lifted π0.5 from 58.35% to 67.37% and ranked #1 on RoboDojo; extended dual-stream DINOv2+DiT to 90.0% deformable and 83.8% rigid real-robot sorting."
+        zh: "定位 FLOWER 双流跨臂门控塌缩掉点（50.15%→47.46%），基于共享 VLM + Flow Matching 将 14D 动作拆为左右臂独立 Token（7+7）并设计对称块因果掩码，经 5 档粒度-算力消融将 RoboTwin 提至 62.70%、RoboDojo 综合分由 4.89 提至 7.07（+44.6%）；解冻 VLM 全量微调迁移至 π0.5，使 RoboTwin 由 58.35% 提至 67.37%；拓展双流跨臂 DINOv2+DiT，真机柔性/刚性物体分拣达 90.0% / 83.8%。",
+        en: "Diagnosed cross-arm gating collapse in FLOWER (50.15%→47.46%) and restructured a shared VLM + Flow Matching backbone with split left/right arm tokens (7+7) and symmetric block-causal masking, reaching 62.70% on RoboTwin and lifting RoboDojo score from 4.89 to 7.07 (+44.6%) via 5-granularity FLOPs ablations. Full VLM fine-tuning lifted π0.5 from 58.35% to 67.37% on RoboTwin; extended dual-stream DINOv2+DiT to 90.0% deformable and 83.8% rigid real-robot sorting."
       },
       meta: "π0.5 · FLOWER · DINOv2+DiT · Flow Matching"
     },
