@@ -165,8 +165,8 @@ window.SITE_DATA = {
     {
       period: { zh: "2026.09 – 至今", en: "2026.09 – Present" },
       detail: {
-        zh: "<strong>浙江大学 Hello World RoboMaster 战队</strong> · 算法组队员（能量机关几何位姿解算优化，共面 5 点 SQPNP 内录基准精修命中率 97.6%，关键点缺失下旋转中心定位偏差 3.13 px → 0.11 px）",
-        en: "<strong>ZJU Hello World RoboMaster Team</strong> · Algorithm Member (Energy-mechanism geometric pose estimation via coplanar 5-pt SQPNP: 97.6% refinement hit rate, rotation-center error 3.13 px → 0.11 px under keypoint dropout on recorded benchmark)"
+        zh: "<strong>浙江大学 Hello World RoboMaster 战队</strong> · 算法组队员",
+        en: "<strong>ZJU Hello World RoboMaster Team</strong> · Algorithm Member"
       }
     },
     {
