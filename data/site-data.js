@@ -117,7 +117,7 @@ window.SITE_DATA = {
         zh: "定位 FLOWER 双流跨臂门控塌缩掉点（50.15%→47.46%），基于共享 VLM + Flow Matching 将 14D 动作拆为左右臂独立 Token（7+7）并设计对称块因果掩码，经 5 档粒度-算力消融将 RoboTwin 提至 62.70%；解冻 VLM 全量微调迁移至多基座，使 π0.5 由 58.35% 提至 67.37% 并夺得 RoboDojo 泛化基准第一；拓展双流跨臂 DINOv2+DiT，真机柔性/刚性物体分拣达 90.0% / 83.8%。",
         en: "Diagnosed cross-arm gating collapse in FLOWER (50.15%→47.46%) and restructured a shared VLM + Flow Matching backbone with split left/right arm tokens (7+7) and symmetric block-causal masking, reaching 62.70% on RoboTwin via 5-granularity FLOPs ablations. Full VLM fine-tuning lifted π0.5 from 58.35% to 67.37% and ranked #1 on RoboDojo; extended dual-stream DINOv2+DiT to 90.0% deformable and 83.8% rigid real-robot sorting."
       },
-      meta: "π0.5 · FLOWER · DINOv2 + DiT · Flow Matching · PiPER-X"
+      meta: "π0.5 · FLOWER · DINOv2+DiT · Flow Matching"
     },
     {
       title: {
@@ -128,7 +128,7 @@ window.SITE_DATA = {
         zh: "BiWAM 以反事实消融排除侧枝 JEPA，内嵌末端 ROI 池化与动作-后果交错因果掩码，经零 LR 梯度预检与尖峰熔断解决训练崩溃后 RoboTwin 达 60.24%（抗扰较基线 +11.54pp），无填充单臂重构迁移 LIBERO-Plus 零样本抗扰达 63.29%；PaWAM 按 B 样条速率分段并融合无泄漏 Progress Query 与 2 步未来潜特征预测，0.5B 单流模型真机柔性分拣由同量级基线 22.5% 提至 72.5%（与 π0.5 的 71.3% 持平）且同卡时延仅为其 28%，长程折叠装箱达 80.0%（支持扰动回退）。",
         en: "For BiWAM, ruled out side-branch JEPA via counterfactual ablations, embedded end-effector ROI pooling with action-outcome interleaved causal masking, and fixed training collapse via zero-LR gradient prechecks and spike skipping—reaching 60.24% on RoboTwin (+11.54pp robustness) and 63.29% zero-shot perturbation transfer on LIBERO-Plus. For PaWAM, B-spline substage parsing with Progress Query and 2-step latent foresight matched π0.5 on real-robot deformable sorting (72.5% vs. 71.3%; up from 22.5% same-scale baseline) at 28% of its same-GPU latency, and 80.0% box folding with perturbation recovery."
       },
-      meta: "BiWAM · PaWAM · LIBERO-Plus · RoboTwin · Progress Query"
+      meta: "BiWAM · PaWAM · RoboTwin · LIBERO-Plus"
     },
     {
       title: {
@@ -139,7 +139,7 @@ window.SITE_DATA = {
         zh: "构建 2 折交叉拟合 Two-Hot 分布型价值网并剔除死区悬停偏置开展离线 RECAP 使接触密集精密插装由 15.0% 提至 52.5%，协同底层死区补偿进一步达 87.5%；设计五档速度条件与流匹配 CFG 外推，使柔性物体零干预连续分拣达 580 件/h；基于冻结 DINOv2 构建策略解耦可复用 256D 潜表征，协同轨迹时间重参数化调速（LCB 选档）与块末 Smoothstep 残差，以 TD3+BC 结合 10 头悲观 Critic 集成（SAC-N）抑制 Q 漂移，使动作抖动由 6.9° 压至 1.05°、执行节拍 +68.9%。",
         en: "Built a 2-fold cross-fitted Two-Hot distributional value net and filtered deadband hover bias for offline RECAP, lifting contact-rich precision insertion from 15.0% to 52.5%, and further to 87.5% with low-level deadband compensation. Added 5-level speed conditioning with Flow-Matching CFG to reach 580 pkg/h zero-intervention deformable sorting. Further trained a policy-agnostic 256D DINOv2 RL representation combining LCB trajectory time-warping and chunk-tail Smoothstep residuals via TD3+BC with a 10-head SAC-N critic ensemble, cutting jitter from 6.9° to 1.05° and boosting execution tempo by +68.9%."
       },
-      meta: "RECAP · Two-Hot · Flow CFG · TD3+BC · SAC-N"
+      meta: "RECAP · Two-Hot · TD3+BC · SAC-N"
     },
     {
       title: {
@@ -150,7 +150,7 @@ window.SITE_DATA = {
         zh: "针对长程操作中动作历史诱发的夹爪状态复制捷径（copycat shortcut），改用 9 帧 4×4 空间池化观测网格与历史帧 Dropout，并引入三次 Hermite 连续正则消除多物体顺序装箱衔接跳变；仅对人工介入纠偏段计算监督损失开展多轮闭环 HG-DAgger 迭代，使长程折叠装箱无干预成功率在轻量策略上由 30.0% 提至 82.5%，迁移至 π0.5 达 88.9%。",
         en: "Diagnosed gripper copycat shortcuts triggered by action history and replaced them with 9-frame 4×4 spatial pooling plus history-frame dropout, applying cubic Hermite continuity regularization to eliminate motion jumps in sequential multi-object packing. Ran multi-round closed-loop HG-DAgger computing losses strictly on human-intervention segments, raising zero-intervention box-folding success from 30.0% to 82.5% on a lightweight policy and reaching 88.9% when transferred to π0.5."
       },
-      meta: "HG-DAgger · Spatial Pooling · History Dropout · Cubic Hermite"
+      meta: "HG-DAgger · Spatial Pooling · Hermite Reg"
     }
   ],
 
