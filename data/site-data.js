@@ -2,17 +2,17 @@ window.SITE_DATA = {
   profile: {
     name: { zh: "张俊森", en: "Junsen Zhang" },
     heroName: { zh: "张俊森 <span class=\"hero-en\">Junsen Zhang</span>", en: "Junsen Zhang <span class=\"hero-zh\">张俊森</span>" },
-    email: "zhangjunsen8323@163.com",
+    email: "22671110@zju.edu.cn",
     wechat: "Sen18650538323",
-    resumePdf: "assets/Junsen_Zhang_Resume.pdf",
+    resumePdf: "assets/Junsen_Zhang_Resume.pdf?v=20261203a",
     bio: {
       zh: [
-        "我目前是浙江大学结构工程专业硕士生，研究兴趣聚焦于具身智能、双臂视觉-语言-动作模型（VLA）、世界动作模型（WAM）以及面向真实机器人系统的在线与离线强化学习。",
-        "我曾在擎仓机器人（QuicRobot）具身智能算法团队实习，负责双臂快递供包策略演进与 Data Scaling、在线残差强化学习节拍优化、长程多阶段操作与精密装配泛化，以及跨机统一推理框架与高并发仿真评测工程，相关工作产出 3 篇 CVPR 2027 投稿论文（PaWAM、Duo 与 BiWAM）。"
+        "我目前是浙江大学结构工程专业硕士生，研究兴趣聚焦于具身智能、双臂视觉-语言-动作模型（VLA）架构、轻量化世界动作模型（WAM）以及面向真实机器人系统的离线与在线强化学习后训练。",
+        "我曾在擎仓机器人（QuicRobot）具身智能算法团队实习，聚焦双臂 VLA 统一时空架构重构与多基座全量后训练、WAM 因果交互建模与跨构型迁移，以及离线 RECAP、在线时空双残差 RL 与多轮闭环 HG-DAgger 优化，相关工作产出 3 篇 CVPR 2027 在审论文（PaWAM、Duo 与 BiWAM）。"
       ],
       en: [
-        "I am an M.Sc. student at Zhejiang University working on Embodied AI, bimanual Vision-Language-Action (VLA) policies, World-Action Models (WAM), and real-robot reinforcement learning.",
-        "Previously, I was an Embodied AI Algorithm Intern at QuicRobot, where I worked on bimanual parcel induction policy scaling, online residual RL throughput optimization, long-horizon and precision manipulation generalization, and unified inference & simulation infrastructure. My work contributes to three CVPR 2027 submissions (PaWAM, Duo, and BiWAM)."
+        "I am an M.Sc. student at Zhejiang University working on Embodied AI, bimanual Vision-Language-Action (VLA) architectures, lightweight World-Action Models (WAM), and offline/online reinforcement learning post-training for real robots.",
+        "Previously, I was an Embodied AI Algorithm Intern at QuicRobot, focusing on unified bimanual VLA spatiotemporal architecture design and full fine-tuning, causal WAM modeling and cross-embodiment transfer, and closed-loop post-training via offline RECAP, online spatiotemporal residual RL, and HG-DAgger. My work contributes to three CVPR 2027 submissions (PaWAM, Duo, and BiWAM)."
       ]
     }
   },
@@ -24,8 +24,8 @@ window.SITE_DATA = {
       fullVideo: "assets/demos/desktop-soft-feeding.mp4",
       poster: "assets/posters/desktop-soft-feeding.jpg",
       title: {
-        zh: "桌面静态双臂快递供包",
-        en: "Tabletop Bimanual Parcel Feeding"
+        zh: "桌面双臂柔性/刚性物体分拣",
+        en: "Tabletop Bimanual Deformable & Rigid Sorting"
       }
     },
     {
@@ -34,8 +34,8 @@ window.SITE_DATA = {
       fullVideo: "assets/demos/piperx-conveyor-4k.mp4",
       poster: "assets/posters/piperx-conveyor-4k.jpg",
       title: {
-        zh: "PiPER-X 传送带双臂供包",
-        en: "PiPER-X Conveyor Parcel Feeding"
+        zh: "PiPER-X 动态传送带双臂连续分拣",
+        en: "PiPER-X Dynamic Conveyor Bimanual Sorting"
       }
     },
     {
@@ -44,8 +44,8 @@ window.SITE_DATA = {
       fullVideo: "assets/demos/a1z-conveyor-1118mg.mp4",
       poster: "assets/posters/a1z-conveyor-1118mg.jpg",
       title: {
-        zh: "星海图 A1Z 双传送带混流供包",
-        en: "Galaxea A1Z Dual-Conveyor Mixed Feeding"
+        zh: "星海图 A1Z 跨构型双带混流分拣",
+        en: "Galaxea A1Z Cross-Embodiment Dual-Conveyor Sorting"
       }
     },
     {
@@ -54,8 +54,8 @@ window.SITE_DATA = {
       fullVideo: "assets/demos/fold-box-bottle.mp4",
       poster: "assets/posters/fold-box-bottle.jpg",
       title: {
-        zh: "双臂折盒与水瓶装箱",
-        en: "Bimanual Box Folding & Bottle Packing"
+        zh: "双臂长程折盒与多物体顺序装箱",
+        en: "Long-Horizon Box Folding & Sequential Multi-Object Packing"
       }
     },
     {
@@ -64,8 +64,8 @@ window.SITE_DATA = {
       fullVideo: "assets/demos/fold-box-toy383.mp4",
       poster: "assets/posters/fold-box-toy383.jpg",
       title: {
-        zh: "双臂折盒与玩偶装箱",
-        en: "Bimanual Box Folding & Toy Packing"
+        zh: "双臂长程折叠装箱（无干预闭环）",
+        en: "Zero-Intervention Long-Horizon Box Folding & Packing"
       }
     },
     {
@@ -74,8 +74,8 @@ window.SITE_DATA = {
       fullVideo: "assets/demos/screw-single-hole-full.mp4",
       poster: "assets/posters/screw-single-hole-thumb.jpg",
       title: {
-        zh: "单臂精密插螺丝入孔",
-        en: "Single-Arm Precision Screw Insertion"
+        zh: "单臂接触密集精密插装",
+        en: "Contact-Rich Single-Arm Precision Insertion"
       }
     }
   ],
@@ -87,7 +87,7 @@ window.SITE_DATA = {
       mediaSrc: "assets/figures/pawam-arch.png",
       title: "PaWAM: A Substage-Guided and Progress-Aware World-Action Model for Multi-Stage Manipulation",
       authors: "Juyue Dong, Yizhi Chen, <strong>Junsen Zhang</strong>, Binhua Zuo",
-      venue: "CVPR 2027 Submission (Under Review)"
+      venue: "CVPR 2027, under review"
     },
     {
       id: "duo",
@@ -95,7 +95,7 @@ window.SITE_DATA = {
       mediaSrc: "assets/figures/duo-arch.png",
       title: "Duo: Towards Spatiotemporal Action Coordination in Bimanual Policies",
       authors: "Zhimu Zhou, Yuqi Yang, Yixin Lin, <strong>Junsen Zhang</strong>, Jian Zhao, Jiayu Zhong, Jiaxun Sun, Bingxin Wang, Binhua Zuo, Bo Zhao",
-      venue: "CVPR 2027 Submission (Under Review)"
+      venue: "CVPR 2027, under review"
     },
     {
       id: "biwam",
@@ -103,54 +103,54 @@ window.SITE_DATA = {
       mediaSrc: "assets/figures/biwam-arch.png",
       title: "BiWAM: A Lightweight Bimanual World-Action Model with Causal Interaction Modeling",
       authors: "Hongming Fu, Yuqi Yang, Zhimu Zhou, <strong>Junsen Zhang</strong>, Yixin Lin, Binhua Zuo, Bo Zhao",
-      venue: "CVPR 2027 Submission (Under Review)"
+      venue: "CVPR 2027, under review"
     }
   ],
 
   work: [
     {
       title: {
-        zh: "双臂供包策略与 Data Scaling",
-        en: "Bimanual Policies & Real-Robot Scaling"
+        zh: "双臂 VLA 统一时空架构与后训练",
+        en: "Unified Bimanual VLA Architecture & Post-Training"
       },
       desc: {
-        zh: "参与双流 DINO-DiT（跨臂注意力、增量动作块、RTC 闭环）与共享主干 FLOWER 改造，PiPER-X 80 次盲测软包达 90.0%、硬包 83.8%；独立完成硬包 2h–32h 无泄漏切分与 400 次真机盲测，32h 档双流架构升至 72.5%、单包耗时由 36.2s 降至 23.1s。",
-        en: "Contributed to Dual-Stream DINO-DiT (cross-arm attention, delta action chunks, RTC alignment) and shared-backbone FLOWER (90.0% soft / 83.8% rigid over 80 blind trials); led leak-free 2h–32h splits and 400 real-robot trials, lifting 32h success to 72.5% and cutting cycle time from 36.2s to 23.1s."
+        zh: "定位 FLOWER 双流跨臂门控塌缩掉点（50.15%→47.46%），基于共享 VLM + Flow Matching 将 14D 动作拆为左右臂独立 Token（7+7）并设计对称块因果掩码，经 5 档粒度-算力消融将 RoboTwin 提至 62.70%；解冻 VLM 全量微调迁移至多基座，使 π0.5 由 58.35% 提至 67.37% 并夺得 RoboDojo 泛化基准第一；拓展双流跨臂 DINOv2+DiT，真机柔性/刚性物体分拣达 90.0% / 83.8%。",
+        en: "Diagnosed cross-arm gating collapse in FLOWER (50.15%→47.46%) and restructured a shared VLM + Flow Matching backbone with split left/right arm tokens (7+7) and symmetric block-causal masking, reaching 62.70% on RoboTwin via 5-granularity FLOPs ablations. Full VLM fine-tuning lifted π0.5 from 58.35% to 67.37% and ranked #1 on RoboDojo; extended dual-stream DINOv2+DiT to 90.0% deformable and 83.8% rigid real-robot sorting."
       },
-      meta: "DINOv2 + DiT · FLOWER · π0.5 · PiPER-X"
+      meta: "π0.5 · FLOWER · DINOv2 + DiT · Flow Matching · PiPER-X"
     },
     {
       title: {
-        zh: "在线残差 RL 与精密插螺丝优化",
-        en: "Online Residual RL & Screw Insertion"
+        zh: "轻量化世界动作模型（WAM）与跨构型迁移",
+        en: "Lightweight World-Action Models & Cross-Embodiment Transfer"
       },
       desc: {
-        zh: "通过 B-spline 时间规整与速度条件引导将软包离线执行提至 333 包/h（短段峰值 638 包/h），进一步设计 256D RL Token 双频残差策略（Smoothstep + TD3+BC）将在线有效节拍提升 +68.9%；将单臂 DINO-DiT 拓展至插螺丝并解除固件 1.5° 死区，40 次入孔评测由 15.0%（6/40）提至 87.5%（35/40）。",
-        en: "Lifted offline parcel feeding to 333 pkg/h (638 pkg/h burst) via B-spline time-warping and speed conditioning, and improved online effective tempo by +68.9% with a dual-rate 256D RL token Smoothstep TD3+BC controller. Extended single-arm DINO-DiT to screw insertion, eliminating a 1.5° firmware deadband to lift 40-trial success from 15.0% (6/40) to 87.5% (35/40)."
+        zh: "BiWAM 以反事实消融排除侧枝 JEPA，内嵌末端 ROI 池化与动作-后果交错因果掩码，经零 LR 梯度预检与尖峰熔断解决训练崩溃后 RoboTwin 达 60.24%（抗扰较基线 +11.54pp），无填充单臂重构迁移 LIBERO-Plus 零样本抗扰达 63.29%；PaWAM 按 B 样条速率分段并融合无泄漏 Progress Query 与 2 步未来潜特征预测，0.5B 单流模型真机柔性分拣由同量级基线 22.5% 提至 72.5%（与 π0.5 的 71.3% 持平）且同卡时延仅为其 28%，长程折叠装箱达 80.0%（支持扰动回退）。",
+        en: "For BiWAM, ruled out side-branch JEPA via counterfactual ablations, embedded end-effector ROI pooling with action-outcome interleaved causal masking, and fixed training collapse via zero-LR gradient prechecks and spike skipping—reaching 60.24% on RoboTwin (+11.54pp robustness) and 63.29% zero-shot perturbation transfer on LIBERO-Plus. For PaWAM, B-spline substage parsing with Progress Query and 2-step latent foresight matched π0.5 on real-robot deformable sorting (72.5% vs. 71.3%; up from 22.5% same-scale baseline) at 28% of its same-GPU latency, and 80.0% box folding with perturbation recovery."
       },
-      meta: "TD3+BC · RL Token · RECAP · Dual-CFG"
+      meta: "BiWAM · PaWAM · LIBERO-Plus · RoboTwin · Progress Query"
     },
     {
       title: {
-        zh: "跨任务泛化与世界模型（WAM）消融",
-        en: "Cross-Task Generalization & WAM Ablations"
+        zh: "离线 RECAP 与在线时空双残差 RL",
+        en: "Offline RECAP & Online Spatiotemporal Residual RL"
       },
       desc: {
-        zh: "将 DINO-DiT 拓展至折盒装玩偶，多帧历史网格与 HG-DAgger 迭代将无干预成功率由 30% 升至 82.5%，并负责 PaWAM 真机评测（80.0%）；在 RoboTwin 2.0 完成 BiWAM 8 组消融（主干 60.24%，零 LR 预检排查梯度爆炸恢复 9.97%→57.80%），并将双臂架构移植至单臂 LIBERO-Plus 零样本扰动集（63.29%）。",
-        en: "Scaled DINO-DiT to long-horizon box folding via multi-frame history grids and HG-DAgger (30% to 82.5% zero-intervention) and evaluated PaWAM (80.0%). Completed 8 BiWAM ablations on RoboTwin 2.0 (60.24% full, recovering a gradient-exploding variant from 9.97% to 57.80%) and ported the architecture to single-arm LIBERO-Plus (63.29%)."
+        zh: "构建 2 折交叉拟合 Two-Hot 分布型价值网并剔除死区悬停偏置开展离线 RECAP 使接触密集精密插装由 15.0% 提至 52.5%，协同底层死区补偿进一步达 87.5%；设计五档速度条件与流匹配 CFG 外推，使柔性物体零干预连续分拣达 580 件/h；基于冻结 DINOv2 构建策略解耦可复用 256D 潜表征，协同轨迹时间重参数化调速（LCB 选档）与块末 Smoothstep 残差，以 TD3+BC 结合 10 头悲观 Critic 集成（SAC-N）抑制 Q 漂移，使动作抖动由 6.9° 压至 1.05°、执行节拍 +68.9%。",
+        en: "Built a 2-fold cross-fitted Two-Hot distributional value net and filtered deadband hover bias for offline RECAP, lifting contact-rich precision insertion from 15.0% to 52.5%, and further to 87.5% with low-level deadband compensation. Added 5-level speed conditioning with Flow-Matching CFG to reach 580 pkg/h zero-intervention deformable sorting. Further trained a policy-agnostic 256D DINOv2 RL representation combining LCB trajectory time-warping and chunk-tail Smoothstep residuals via TD3+BC with a 10-head SAC-N critic ensemble, cutting jitter from 6.9° to 1.05° and boosting execution tempo by +68.9%."
       },
-      meta: "HG-DAgger · PaWAM · BiWAM · LIBERO-Plus"
+      meta: "RECAP · Two-Hot · Flow CFG · TD3+BC · SAC-N"
     },
     {
       title: {
-        zh: "真机统一推理框架与仿真评测工程",
-        en: "Unified Inference & Simulation Infra"
+        zh: "历史防捷径与多轮闭环 HG-DAgger",
+        en: "Anti-Shortcut History Modeling & Multi-Round HG-DAgger"
       },
       desc: {
-        zh: "参与构建真机统一推理框架，实现 π0.5 / FLOWER / DINO-DiT 依赖隔离、YAML 配置切换与多级安全预检，并通过冻结输入对照排查跨机推理时延退化；修复 RoboDojo 日志管道死锁与容器多卡 EGL 渲染崩溃，并参与完成 RoboTwin / RoboDojo / LIBERO 三大基准超 10 万集仿真评测。",
-        en: "Co-built a unified real-robot inference framework with dependency isolation, YAML policy switching, multi-stage safety prechecks, and frozen-input latency debugging across heterogeneous machines. Fixed RoboDojo pipe deadlocks and multi-GPU EGL rendering crashes, supporting 100k+ simulation evaluation episodes."
+        zh: "针对长程操作中动作历史诱发的夹爪状态复制捷径（copycat shortcut），改用 9 帧 4×4 空间池化观测网格与历史帧 Dropout，并引入三次 Hermite 连续正则消除多物体顺序装箱衔接跳变；仅对人工介入纠偏段计算监督损失开展多轮闭环 HG-DAgger 迭代，使长程折叠装箱无干预成功率在轻量策略上由 30.0% 提至 82.5%，迁移至 π0.5 达 88.9%。",
+        en: "Diagnosed gripper copycat shortcuts triggered by action history and replaced them with 9-frame 4×4 spatial pooling plus history-frame dropout, applying cubic Hermite continuity regularization to eliminate motion jumps in sequential multi-object packing. Ran multi-round closed-loop HG-DAgger computing losses strictly on human-intervention segments, raising zero-intervention box-folding success from 30.0% to 82.5% on a lightweight policy and reaching 88.9% when transferred to π0.5."
       },
-      meta: "PyTorch · YAML · MuJoCo · RoboTwin · RoboDojo"
+      meta: "HG-DAgger · Spatial Pooling · History Dropout · Cubic Hermite"
     }
   ],
 
@@ -165,21 +165,21 @@ window.SITE_DATA = {
     {
       period: { zh: "2026.09 – 至今", en: "2026.09 – Present" },
       detail: {
-        zh: "<strong>浙江大学 Hello World RoboMaster 战队</strong> · 算法组队员",
-        en: "<strong>ZJU Hello World RoboMaster Team</strong> · Algorithm Member"
+        zh: "<strong>浙江大学 Hello World RoboMaster 战队</strong> · 算法组队员（能量机关几何位姿解算优化，共面 5 点 SQPNP 内录基准精修命中率 97.6%，关键点缺失下旋转中心定位偏差 3.13 px → 0.11 px）",
+        en: "<strong>ZJU Hello World RoboMaster Team</strong> · Algorithm Member (Energy-mechanism geometric pose estimation via coplanar 5-pt SQPNP: 97.6% refinement hit rate, rotation-center error 3.13 px → 0.11 px under keypoint dropout on recorded benchmark)"
       }
     },
     {
       period: "2026.09 – 2029.06",
       detail: {
-        zh: "<strong>浙江大学</strong> · 结构工程（硕士）",
+        zh: "<strong>浙江大学</strong> · 结构工程 · 硕士（985）",
         en: "<strong>Zhejiang University</strong> · M.Sc. in Structural Engineering"
       }
     },
     {
       period: "2022.09 – 2026.06",
       detail: {
-        zh: "<strong>福州大学</strong> · 土木工程（工学学士）",
+        zh: "<strong>福州大学</strong> · 土木工程 · 学士（211）",
         en: "<strong>Fuzhou University</strong> · B.Eng. in Civil Engineering"
       }
     }
@@ -190,7 +190,7 @@ window.SITE_DATA = {
       nav: { demos: "真机演示", pubs: "学术论文", work: "代表工作", exp: "经历" },
       navResume: "简历 PDF",
       cvLabel: "简历 / CV (PDF)",
-      emailLabel: "zhangjunsen8323@163.com",
+      emailLabel: "22671110@zju.edu.cn",
       wechatLabel: "WeChat: Sen18650538323",
       wechatCopied: "✓ 已复制 Sen18650538323",
       secDemosTitle: "真机演示",
@@ -202,7 +202,7 @@ window.SITE_DATA = {
       nav: { demos: "Highlights", pubs: "Publications", work: "Work", exp: "Experience" },
       navResume: "CV (PDF)",
       cvLabel: "CV (PDF)",
-      emailLabel: "Email",
+      emailLabel: "22671110@zju.edu.cn",
       wechatLabel: "WeChat: Sen18650538323",
       wechatCopied: "✓ Copied Sen18650538323",
       secDemosTitle: "Highlights",
