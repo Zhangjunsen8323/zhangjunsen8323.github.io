@@ -8,7 +8,7 @@
   --line: #e5e2da;
   --accent: #24549c;
   --wrap: 960px;
-  --measure: 68ch;
+  --measure: 100%;
   --font-sans: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
   --font-mono: "JetBrains Mono", "SFMono-Regular", ui-monospace, Menlo, Consolas, monospace;
   color-scheme: light;
@@ -162,6 +162,18 @@ img, video {
 
 .bio p:last-child {
   margin-bottom: 0;
+}
+
+html[lang="zh-CN"] .bio p {
+  text-align: justify;
+  text-justify: inter-ideograph;
+  text-wrap: pretty;
+}
+
+.work-desc,
+html[lang="en"] .bio p {
+  text-align: left;
+  text-wrap: pretty;
 }
 
 .bio a {
