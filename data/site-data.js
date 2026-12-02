@@ -4,7 +4,7 @@ window.SITE_DATA = {
     heroName: { zh: "张俊森 <span class=\"hero-en\">Junsen Zhang</span>", en: "Junsen Zhang <span class=\"hero-zh\">张俊森</span>" },
     email: "22671110@zju.edu.cn",
     wechat: "Sen18650538323",
-    resumePdf: "assets/Junsen_Zhang_Resume.pdf?v=20261203e",
+    resumePdf: "assets/Junsen_Zhang_Resume.pdf?v=20261203f",
     bio: {
       zh: [
         "我目前是浙江大学结构工程专业硕士生，研究兴趣聚焦于具身智能、双臂视觉-语言-动作模型（VLA）架构、轻量化世界动作模型（WAM）以及面向真实机器人系统的离线与在线强化学习后训练。",
@@ -172,14 +172,14 @@ window.SITE_DATA = {
     {
       period: "2026.09 – 2029.06",
       detail: {
-        zh: "<strong>浙江大学</strong> · 结构工程 · 硕士（985）",
+        zh: "<strong>浙江大学（985）</strong> · 结构工程 · 硕士",
         en: "<strong>Zhejiang University</strong> · M.Sc. in Structural Engineering"
       }
     },
     {
       period: "2022.09 – 2026.06",
       detail: {
-        zh: "<strong>福州大学</strong> · 土木工程 · 学士（211）",
+        zh: "<strong>福州大学（211）</strong> · 土木工程 · 学士",
         en: "<strong>Fuzhou University</strong> · B.Eng. in Civil Engineering"
       }
     }
