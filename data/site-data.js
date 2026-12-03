@@ -44,18 +44,8 @@ window.SITE_DATA = {
       fullVideo: "assets/demos/a1z-conveyor-1118mg.mp4",
       poster: "assets/posters/a1z-conveyor-1118mg.jpg",
       title: {
-        zh: "星海图 A1Z 跨构型硬软包一镜到底连续分拣（2× 加速）",
-        en: "Galaxea A1Z Rigid & Soft Parcel Uncut Continuous Sorting (2×)"
-      }
-    },
-    {
-      id: "a1z-100parcel-allflipped",
-      thumbVideo: "assets/demos/a1z-100parcel-allflipped-thumb.mp4",
-      fullVideo: "assets/demos/a1z-100parcel-allflipped.mp4",
-      poster: "assets/posters/a1z-100parcel-allflipped.jpg",
-      title: {
-        zh: "星海图 A1Z 100 包全反面 11 分钟长测节选（2×）",
-        en: "Galaxea A1Z 11-Min 100-Parcel Run Excerpt (2×)"
+        zh: "星海图 A1Z 跨构型硬软包分拣（2×）",
+        en: "Galaxea A1Z Cross-Embodiment Sorting (2×)"
       }
     },
     {
