@@ -44,8 +44,8 @@ window.SITE_DATA = {
       fullVideo: "assets/demos/a1z-conveyor-1118mg.mp4",
       poster: "assets/posters/a1z-conveyor-1118mg.jpg",
       title: {
-        zh: "星海图 A1Z 跨构型硬软包分拣（2×）",
-        en: "Galaxea A1Z Cross-Embodiment Sorting (2×)"
+        zh: "星海图 A1Z 跨构型混流分拣（2×）",
+        en: "Galaxea A1Z Cross-Embodiment Mixed Sorting (2×)"
       }
     },
     {
