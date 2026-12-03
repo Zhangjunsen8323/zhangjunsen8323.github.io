@@ -40,12 +40,22 @@ window.SITE_DATA = {
     },
     {
       id: "a1z-conveyor-1118mg",
-      thumbVideo: "assets/demos/a1z-conveyor-1118mg.mp4",
+      thumbVideo: "assets/demos/a1z-conveyor-1118mg-thumb.mp4",
       fullVideo: "assets/demos/a1z-conveyor-1118mg.mp4",
       poster: "assets/posters/a1z-conveyor-1118mg.jpg",
       title: {
-        zh: "星海图 A1Z 跨构型双带混流分拣",
-        en: "Galaxea A1Z Cross-Embodiment Dual-Conveyor Sorting"
+        zh: "星海图 A1Z 跨构型硬软包一镜到底连续分拣（2× 加速）",
+        en: "Galaxea A1Z Rigid & Soft Parcel Uncut Continuous Sorting (2×)"
+      }
+    },
+    {
+      id: "a1z-100parcel-allflipped",
+      thumbVideo: "assets/demos/a1z-100parcel-allflipped-thumb.mp4",
+      fullVideo: "assets/demos/a1z-100parcel-allflipped.mp4",
+      poster: "assets/posters/a1z-100parcel-allflipped.jpg",
+      title: {
+        zh: "星海图 A1Z 100 包全反面 11 分钟长测节选（2×）",
+        en: "Galaxea A1Z 11-Min 100-Parcel Run Excerpt (2×)"
       }
     },
     {
@@ -136,8 +146,8 @@ window.SITE_DATA = {
         en: "Offline RECAP & Online Spatiotemporal Residual RL"
       },
       desc: {
-        zh: "构建 2 折交叉拟合 Two-Hot 分布型价值网并剔除死区悬停偏置开展离线 RECAP 使接触密集精密插装由 15.0% 提至 52.5%，协同底层死区补偿进一步达 87.5%；设计五档速度条件与流匹配 CFG 外推，使柔性物体零干预连续分拣达 580 件/h；基于冻结 DINOv2 构建策略解耦可复用 256D 潜表征，协同轨迹时间重参数化调速（LCB 选档）与块末 Smoothstep 残差，以 TD3+BC 结合 10 头悲观 Critic 集成（SAC-N）抑制 Q 漂移，使动作抖动由 6.9° 压至 1.05°、执行节拍 +68.9%。",
-        en: "Built a 2-fold cross-fitted Two-Hot distributional value net and filtered deadband hover bias for offline RECAP, lifting contact-rich precision insertion from 15.0% to 52.5%, and further to 87.5% with low-level deadband compensation. Added 5-level speed conditioning with Flow-Matching CFG to reach 580 pkg/h zero-intervention deformable sorting. Further trained a policy-agnostic 256D DINOv2 RL representation combining LCB trajectory time-warping and chunk-tail Smoothstep residuals via TD3+BC with a 10-head SAC-N critic ensemble, cutting jitter from 6.9° to 1.05° and boosting execution tempo by +68.9%."
+        zh: "构建 2 折交叉拟合 Two-Hot 分布型价值网并剔除死区悬停偏置开展离线 RECAP 使接触密集精密插装由 15.0% 提至 52.5%，协同底层死区补偿进一步达 87.5%；设计五档速度条件与流匹配 CFG 外推，使复杂翻面分拣稳态达 540 件/h（100 包全反面长测成功率 84%，无干预峰值 678 件/h）；基于冻结 DINOv2 构建策略解耦可复用 256D 潜表征，协同轨迹时间重参数化调速（LCB 选档）与块末 Smoothstep 残差，以 TD3+BC 结合 10 头悲观 Critic 集成（SAC-N）抑制 Q 漂移，使动作抖动由 6.9° 压至 1.05°、执行节拍 +68.9%。",
+        en: "Built a 2-fold cross-fitted Two-Hot distributional value net and filtered deadband hover bias for offline RECAP, lifting contact-rich precision insertion from 15.0% to 52.5%, and further to 87.5% with low-level deadband compensation. Added 5-level speed conditioning with Flow-Matching CFG reaching 540 pkg/h steady-state all-flipped sorting (84% success across a 100-parcel continuous test, 678 pkg/h zero-intervention peak). Further trained a policy-agnostic 256D DINOv2 RL representation combining LCB trajectory time-warping and chunk-tail Smoothstep residuals via TD3+BC with a 10-head SAC-N critic ensemble, cutting jitter from 6.9° to 1.05° and boosting execution tempo by +68.9%."
       },
       meta: "RECAP · Two-Hot · TD3+BC · SAC-N"
     },
