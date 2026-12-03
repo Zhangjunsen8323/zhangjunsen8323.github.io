@@ -24,8 +24,8 @@ window.SITE_DATA = {
       fullVideo: "assets/demos/desktop-soft-feeding.mp4",
       poster: "assets/posters/desktop-soft-feeding.jpg",
       title: {
-        zh: "桌面双臂柔性/刚性物体分拣",
-        en: "Tabletop Bimanual Deformable & Rigid Sorting"
+        zh: "桌面双臂柔性物体分拣",
+        en: "Tabletop Bimanual Deformable Sorting"
       }
     },
     {
