@@ -32,6 +32,20 @@ window.SITE_DATA = {
       }
     },
     {
+      id: "desktop-rigid-feeding",
+      thumbVideo: "assets/demos/desktop-rigid-feeding-thumb.mp4",
+      fullVideo: "assets/demos/desktop-rigid-feeding.mp4",
+      poster: "assets/posters/desktop-rigid-feeding.jpg",
+      title: {
+        zh: "桌面双臂 · 刚性物体分拣",
+        en: "Tabletop Bimanual · Rigid Box Sorting"
+      },
+      subtitle: {
+        zh: "DINOv2+DiT 双流分臂策略 · 1× 实时 · 全反面翻盒 10/10（整体 83.8%）",
+        en: "Dual-stream DINOv2+DiT · 1× real-time · 10/10 face-down flipping (83.8% overall)"
+      }
+    },
+    {
       id: "piperx-conveyor-4k",
       thumbVideo: "assets/demos/piperx-conveyor-4k.mp4",
       fullVideo: "assets/demos/piperx-conveyor-4k.mp4",
@@ -85,6 +99,20 @@ window.SITE_DATA = {
       subtitle: {
         zh: "多轮闭环 HG-DAgger · 1× 实时 · 无干预成功率 82.5%（π0.5 达 88.9%）",
         en: "Multi-round HG-DAgger · 1× real-time · 82.5% zero-intervention (88.9% on π0.5)"
+      }
+    },
+    {
+      id: "desktop-multi-object-sort",
+      thumbVideo: "assets/demos/desktop-multi-object-sort-thumb.mp4",
+      fullVideo: "assets/demos/desktop-multi-object-sort.mp4",
+      poster: "assets/posters/desktop-multi-object-sort.jpg",
+      title: {
+        zh: "桌面双臂 · 多物分类整理",
+        en: "Tabletop Bimanual · Multi-Object Sorting"
+      },
+      subtitle: {
+        zh: "无语言视觉目标 LiLa-WAM · 1× 实时 · 纸杯/胶带/笔记本三类四件零干预",
+        en: "Language-free goal LiLa-WAM · 1× real-time · zero-intervention 4-item sorting"
       }
     },
     {
