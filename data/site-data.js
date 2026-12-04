@@ -137,8 +137,8 @@ window.SITE_DATA = {
         en: "Bimanual VLA Spatiotemporal Architecture & Post-Training"
       },
       desc: {
-        zh: "定位 FLOWER 双流跨臂门控退化（50.15%→47.46%），基于共享 VLM + Flow Matching 将 14D 动作拆为左右臂独立 Token（7+7）并设计对称块因果掩码，经等算力 5 档动作粒度消融将 RoboTwin 提至 62.70%、RoboDojo 综合分由 4.89 提至 7.07（+44.6%）；解冻 VLM 全量微调迁移至 π0.5，RoboTwin 由 58.35% 提至 67.37%；拓展双流跨臂 DINOv2+DiT，真机柔性/刚性物体分拣达 90.0% / 83.8%。",
-        en: "Diagnosed cross-arm gating degradation in FLOWER (50.15%→47.46%) and restructured a shared VLM + Flow Matching backbone with split left/right arm tokens (7+7) and symmetric block-causal masking. Equal-FLOPs ablations across 5 token granularities identified arm-wise splitting (7+7) as optimal, reaching 62.70% on RoboTwin and lifting RoboDojo score from 4.89 to 7.07 (+44.6%). Full VLM fine-tuning lifted π0.5 from 58.35% to 67.37% on RoboTwin; extended dual-stream DINOv2+DiT to 90.0% deformable and 83.8% rigid real-robot sorting."
+        zh: "定位 FLOWER 双流跨臂门控退化（50.15%→47.46%），参与设计共享 VLM + Flow Matching 下的左右臂独立 Token（7+7）与对称块因果掩码，经等算力 5 档动作粒度消融将 RoboTwin 提至 62.70%、RoboDojo 综合分由 4.89 提至 7.07（+44.6%）；解冻 VLM 全量微调迁移至 π0.5，RoboTwin 由 58.35% 提至 67.37%；主导双流跨臂 DINOv2+DiT 真机落地，柔性/刚性物体分拣达 90.0% / 83.8%。",
+        en: "Diagnosed cross-arm gating degradation in FLOWER (50.15%→47.46%) and co-designed split left/right arm tokens (7+7) and symmetric block-causal masking on a shared VLM + Flow Matching backbone. Equal-FLOPs ablations across 5 token granularities identified arm-wise splitting (7+7) as optimal, reaching 62.70% on RoboTwin and lifting RoboDojo score from 4.89 to 7.07 (+44.6%). Full VLM fine-tuning lifted π0.5 from 58.35% to 67.37% on RoboTwin; led real-robot deployment of dual-stream DINOv2+DiT reaching 90.0% deformable and 83.8% rigid sorting."
       },
       meta: "π0.5 · FLOWER · DINOv2+DiT · Flow Matching"
     },
@@ -148,8 +148,8 @@ window.SITE_DATA = {
         en: "Lightweight World-Action Models & Cross-Embodiment Transfer"
       },
       desc: {
-        zh: "BiWAM 经对照消融排除旁路 JEPA，内嵌末端 ROI 池化与动作-结果交错因果掩码，经零学习率梯度预检与梯度尖峰跳过解决训练崩溃后 RoboTwin 达 60.24%（抗扰较基线 +11.54pp），去零填充单臂迁移 LIBERO-Plus 扰动集达 63.29%；PaWAM 按 B 样条速率分段并融合因果可学习 Progress Query 与 2 步未来潜特征预测，0.5B 单流模型真机柔性分拣由同量级基线 22.5% 提至 72.5%（与 π0.5 的 71.3% 持平）且同卡时延仅为其 28%，长程折叠装箱达 80.0%（支持扰动后回退重做）。",
-        en: "For BiWAM, ruled out auxiliary JEPA via controlled ablations, embedded end-effector ROI pooling with action-outcome interleaved causal masking, and resolved training collapse via zero-LR gradient prechecks and spike skipping, reaching 60.24% on RoboTwin (+11.54pp robustness) and 63.29% on the LIBERO-Plus perturbation suite (unseen perturbations). For PaWAM, B-spline substage parsing with causal Progress Query and 2-step latent foresight matched π0.5 on real-robot deformable sorting (72.5% vs. 71.3%; up from 22.5% same-scale baseline) at 28% of its same-GPU latency, and reached 80.0% box folding with perturbation recovery."
+        zh: "BiWAM 经对照消融排除旁路 JEPA，参与构建内嵌末端 ROI 池化与动作-结果交错因果掩码的架构，负责以零学习率梯度预检与梯度尖峰跳过解决训练崩溃，RoboTwin 达 60.24%（抗扰较基线 +11.54pp），去零填充单臂迁移 LIBERO-Plus 扰动集达 63.29%；PaWAM 参与研发基于 B 样条速率分段、因果可学习 Progress Query 与 2 步未来潜特征预测的 0.5B 单流模型并负责多基线训练对齐与真机验证，柔性分拣由同量级基线 22.5% 提至 72.5%（与 π0.5 的 71.3% 持平）且同卡时延仅为其 28%，长程折叠装箱达 80.0%（支持扰动后回退重做）。",
+        en: "For BiWAM, ruled out auxiliary JEPA via controlled ablations, co-built an architecture embedding end-effector ROI pooling with action-outcome interleaved causal masking, and resolved training collapse via zero-LR gradient prechecks and spike skipping, reaching 60.24% on RoboTwin (+11.54pp robustness) and 63.29% on the LIBERO-Plus perturbation suite (unseen perturbations). For PaWAM, co-developed a 0.5B single-stream model with B-spline substage parsing, causal Progress Query, and 2-step latent foresight, and led multi-baseline alignment and real-robot evaluation, matching π0.5 on deformable sorting (72.5% vs. 71.3%; up from 22.5% same-scale baseline) at 28% of its same-GPU latency, and reaching 80.0% box folding with perturbation recovery."
       },
       meta: "BiWAM · PaWAM · RoboTwin · LIBERO-Plus"
     },
