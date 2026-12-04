@@ -7,7 +7,7 @@ window.SITE_DATA = {
     bio: {
       zh: [
         "浙江大学结构工程专业硕士生，研究方向聚焦于具身智能、双臂视觉-语言-动作模型（VLA）架构、轻量化世界动作模型（WAM）及面向真机系统的强化学习后训练。",
-        "2026 年 7–12 月在擎仓机器人（QuicRobot）具身智能算法团队实习，参与双臂 VLA 时空协同架构与多基座全量后训练、轻量化 WAM 因果建模与跨本体迁移，并主导离线 RECAP、在线残差 RL 与多轮闭环 HG-DAgger 真机后训练，相关工作产出 3 篇 CVPR 2027 在审论文（PaWAM、Duo 与 BiWAM）。"
+        "2026 年 7–12 月在擎仓机器人（QuicRobot）具身智能算法团队实习，参与双臂 VLA 时空协同架构与跨策略全量微调、轻量化 WAM 因果建模与跨本体迁移，并主导离线 RECAP、在线残差 RL 与多轮闭环 HG-DAgger 真机后训练，相关工作产出 3 篇 CVPR 2027 在审论文（PaWAM、Duo 与 BiWAM）。"
       ],
       en: [
         "I am an M.Sc. student at Zhejiang University working on Embodied AI, bimanual Vision-Language-Action (VLA) architectures, lightweight World-Action Models (WAM), and offline/online reinforcement learning post-training for real robots.",
@@ -148,7 +148,7 @@ window.SITE_DATA = {
         en: "Lightweight World-Action Models & Cross-Embodiment Transfer"
       },
       desc: {
-        zh: "BiWAM 经对照消融排除旁路 JEPA，内嵌末端 ROI 池化与动作-结果交错因果掩码，经零 LR 预检与梯度尖峰跳过解决训练崩溃后 RoboTwin 达 60.24%（抗扰较基线 +11.54pp），去零填充单臂迁移 LIBERO-Plus 扰动集达 63.29%；PaWAM 按 B 样条速率分段并融合因果可学习 Progress Query 与 2 步未来潜特征预测，0.5B 单流模型真机柔性分拣由同量级基线 22.5% 提至 72.5%（与 π0.5 的 71.3% 持平）且同卡时延仅为其 28%，长程折叠装箱达 80.0%（支持扰动回退）。",
+        zh: "BiWAM 经对照消融排除旁路 JEPA，内嵌末端 ROI 池化与动作-结果交错因果掩码，经零学习率梯度预检与梯度尖峰跳过解决训练崩溃后 RoboTwin 达 60.24%（抗扰较基线 +11.54pp），去零填充单臂迁移 LIBERO-Plus 扰动集达 63.29%；PaWAM 按 B 样条速率分段并融合因果可学习 Progress Query 与 2 步未来潜特征预测，0.5B 单流模型真机柔性分拣由同量级基线 22.5% 提至 72.5%（与 π0.5 的 71.3% 持平）且同卡时延仅为其 28%，长程折叠装箱达 80.0%（支持扰动后回退重做）。",
         en: "For BiWAM, ruled out auxiliary JEPA via controlled ablations, embedded end-effector ROI pooling with action-outcome interleaved causal masking, and resolved training collapse via zero-LR gradient prechecks and spike skipping, reaching 60.24% on RoboTwin (+11.54pp robustness) and 63.29% on the LIBERO-Plus perturbation suite (unseen perturbations). For PaWAM, B-spline substage parsing with causal Progress Query and 2-step latent foresight matched π0.5 on real-robot deformable sorting (72.5% vs. 71.3%; up from 22.5% same-scale baseline) at 28% of its same-GPU latency, and reached 80.0% box folding with perturbation recovery."
       },
       meta: "BiWAM · PaWAM · RoboTwin · LIBERO-Plus"
@@ -159,7 +159,7 @@ window.SITE_DATA = {
         en: "Offline RECAP & Online Residual RL"
       },
       desc: {
-        zh: "构建 2 折交叉验证 Two-Hot 分布型价值网并剔除死区悬停帧偏置开展离线 RECAP，使富接触精密插装由 15.0% 提至 52.5%，协同底层死区补偿进一步达 87.5%；设计五档速度条件与流匹配 CFG 外推，使面单朝下需翻面包裹分拣稳态达 540 件/h（100 包连续长测成功率 84%，无干预峰值 678 件/h）；基于冻结 DINOv2 构建跨策略通用 256D 状态表征，结合轨迹时间重参数化（LCB 调速）与块末 Smoothstep 残差，以 TD3+BC 与 10 头悲观 Critic 集成抑制 Q 值高估，使动作抖动由 6.9° 压至 1.05°、单件周期由 8.4s 缩至 6.9s（峰值吞吐 +68.9%，成功率 88.8%）。",
+        zh: "构建 2 折交叉验证 Two-Hot 分布型价值网并剔除死区悬停帧偏置进行离线 RECAP，使富接触精密插装由 15.0% 提至 52.5%，开启底层死区补偿后进一步达 87.5%；设计五档速度条件与流匹配 CFG 外推，使面单朝下需翻面包裹分拣稳态达 540 件/h（100 包连续长测成功率 84%，无干预峰值 678 件/h）；基于冻结 DINOv2 构建跨策略通用 256D 状态表征，结合轨迹时间重参数化（LCB 调速）与块末 Smoothstep 残差，以 TD3+BC 与 10 头悲观 Critic 集成抑制 Q 值高估，使动作抖动由 6.9° 压至 1.05°、单件周期由 8.4s 缩至 6.9s（峰值吞吐 +68.9%，成功率 88.8%）。",
         en: "Built a 2-fold cross-validated Two-Hot distributional value net and filtered deadband hover frames for offline RECAP, lifting contact-rich precision insertion from 15.0% to 52.5%, and further to 87.5% with low-level deadband compensation. Added 5-level speed conditioning with Flow-Matching CFG reaching 540 pkg/h steady-state sorting for face-down parcels (84% success across a 100-parcel test, 678 pkg/h zero-intervention peak). Trained a policy-agnostic 256D DINOv2 state representation combining LCB trajectory time-warping and chunk-tail Smoothstep residuals via TD3+BC with a 10-head pessimistic critic ensemble, cutting jitter from 6.9° to 1.05° and cycle time from 8.4s to 6.9s (+68.9% peak throughput, 88.8% success)."
       },
       meta: "RECAP · Two-Hot · TD3+BC · Critic Ensemble"
@@ -170,7 +170,7 @@ window.SITE_DATA = {
         en: "History Observation Modeling & Multi-Round HG-DAgger"
       },
       desc: {
-        zh: "针对长程操作中动作历史诱发的夹爪状态复制捷径（copycat shortcut），改用 9 帧 4×4 空间池化观测网格与历史帧 Dropout，并引入三次 Hermite 平滑正则消除多物体顺序装箱衔接跳变；仅对人工介入纠偏段回传损失开展多轮闭环 HG-DAgger 迭代，使长程折叠装箱无干预成功率在轻量策略上由 30.0% 提至 82.5%，迁移至 π0.5 达 88.9%。",
+        zh: "针对长程操作中动作历史诱发的夹爪状态复制捷径（copycat shortcut），改用 9 帧 4×4 空间池化观测网格与历史帧 Dropout，并引入三次 Hermite 平滑正则消除多物体顺序装箱衔接跳变；仅对人工介入纠偏段回传损失进行多轮闭环 HG-DAgger 迭代，使长程折叠装箱无干预成功率在轻量策略上由 30.0% 提至 82.5%，迁移至 π0.5 达 88.9%。",
         en: "Diagnosed gripper copycat shortcuts triggered by action history and replaced them with 9-frame 4×4 spatial pooling plus history-frame dropout, applying cubic Hermite smoothing regularization to eliminate motion jumps in sequential multi-object packing. Ran multi-round closed-loop HG-DAgger computing losses strictly on human-intervention segments, raising zero-intervention box-packing success from 30.0% to 82.5% on a lightweight policy and reaching 88.9% when transferred to π0.5."
       },
       meta: "HG-DAgger · Spatial Pooling · Hermite Reg"
