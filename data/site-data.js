@@ -79,8 +79,8 @@ window.SITE_DATA = {
       fullVideo: "assets/demos/fold-box-bottle.mp4",
       poster: "assets/posters/fold-box-bottle.jpg",
       title: {
-        zh: "桌面双臂 · 多物折叠装箱",
-        en: "Tabletop Bimanual · Multi-Object Box Packing"
+        zh: "桌面双臂 · 水瓶折叠装箱",
+        en: "Tabletop Bimanual · Bottle Box Packing"
       },
       subtitle: {
         zh: "历史观测网格 + 三次 Hermite 平滑 · 1× 实时 · 多物体顺序折叠装箱",
@@ -93,8 +93,8 @@ window.SITE_DATA = {
       fullVideo: "assets/demos/fold-box-toy383.mp4",
       poster: "assets/posters/fold-box-toy383.jpg",
       title: {
-        zh: "桌面双臂 · 无干预折叠装箱",
-        en: "Tabletop Bimanual · Zero-Intervention Packing"
+        zh: "桌面双臂 · 玩具折叠装箱",
+        en: "Tabletop Bimanual · Toy Box Packing"
       },
       subtitle: {
         zh: "多轮闭环 HG-DAgger · 1× 实时 · 无干预成功率 82.5%（π0.5 达 88.9%）",
