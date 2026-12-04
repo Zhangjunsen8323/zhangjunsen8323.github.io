@@ -78,7 +78,7 @@
     grid.querySelectorAll("[data-demo-id]").forEach((card) => {
       const openDemo = () => {
         const demo = data.demos.find((x) => x.id === card.dataset.demoId);
-        if (demo) openModal({ type: "video", title: t(demo.title), subtitle: t(demo.subtitle), src: demo.fullVideo, poster: demo.poster });
+        if (demo) openModal({ type: "video", title: t(demo.title), subtitle: "", src: demo.fullVideo, poster: demo.poster });
       };
       card.addEventListener("click", openDemo);
       card.addEventListener("keydown", (e) => {
@@ -162,7 +162,10 @@
 
     const media = document.getElementById("modal-media");
     if (item.type === "video") {
-      media.innerHTML = `<video src="${item.src}" poster="${item.poster || ""}" autoplay muted loop controls playsinline></video>`;
+      document.querySelectorAll("#demo-grid video").forEach((v) => v.pause());
+      media.innerHTML = `<video src="${item.src}" poster="${item.poster || ""}" preload="auto" autoplay muted loop controls playsinline></video>`;
+      const v = media.querySelector("video");
+      if (v) v.play().catch(() => {});
     } else {
       media.innerHTML = `<img src="${item.src}" alt="${item.title}" />`;
     }
@@ -172,9 +175,14 @@
   function closeModal() {
     const modal = document.getElementById("lightbox-modal");
     const vid = modal.querySelector("video");
-    if (vid) vid.pause();
+    if (vid) {
+      vid.pause();
+      vid.removeAttribute("src");
+      vid.load();
+    }
     document.getElementById("modal-media").innerHTML = "";
     modal.classList.add("hidden");
+    document.querySelectorAll("#demo-grid video").forEach((v) => v.play().catch(() => {}));
   }
 
   function renderAll() {

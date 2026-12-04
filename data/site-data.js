@@ -19,7 +19,7 @@ window.SITE_DATA = {
   demos: [
     {
       id: "desktop-soft-feeding",
-      thumbVideo: "assets/demos/desktop-soft-feeding.mp4",
+      thumbVideo: "assets/demos/desktop-soft-feeding-thumb.mp4",
       fullVideo: "assets/demos/desktop-soft-feeding.mp4",
       poster: "assets/posters/desktop-soft-feeding.jpg",
       title: {
@@ -47,7 +47,7 @@ window.SITE_DATA = {
     },
     {
       id: "piperx-conveyor-4k",
-      thumbVideo: "assets/demos/piperx-conveyor-4k.mp4",
+      thumbVideo: "assets/demos/piperx-conveyor-4k-thumb.mp4",
       fullVideo: "assets/demos/piperx-conveyor-4k.mp4",
       poster: "assets/posters/piperx-conveyor-4k.jpg",
       title: {
@@ -75,7 +75,7 @@ window.SITE_DATA = {
     },
     {
       id: "fold-box-bottle",
-      thumbVideo: "assets/demos/fold-box-bottle.mp4",
+      thumbVideo: "assets/demos/fold-box-bottle-thumb.mp4",
       fullVideo: "assets/demos/fold-box-bottle.mp4",
       poster: "assets/posters/fold-box-bottle.jpg",
       title: {
@@ -89,7 +89,7 @@ window.SITE_DATA = {
     },
     {
       id: "fold-box-toy383",
-      thumbVideo: "assets/demos/fold-box-toy383.mp4",
+      thumbVideo: "assets/demos/fold-box-toy383-thumb.mp4",
       fullVideo: "assets/demos/fold-box-toy383.mp4",
       poster: "assets/posters/fold-box-toy383.jpg",
       title: {
