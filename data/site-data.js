@@ -61,9 +61,9 @@ window.SITE_DATA = {
     },
     {
       id: "a1z-conveyor-1118mg",
-      thumbVideo: "assets/demos/a1z-conveyor-1118mg-thumb.mp4",
-      fullVideo: "assets/demos/a1z-conveyor-1118mg.mp4",
-      poster: "assets/posters/a1z-conveyor-1118mg.jpg",
+      thumbVideo: "assets/demos/a1z-conveyor-1118mg-thumb.mp4?v=20261207e",
+      fullVideo: "assets/demos/a1z-conveyor-1118mg.mp4?v=20261207e",
+      poster: "assets/posters/a1z-conveyor-1118mg.jpg?v=20261207e",
       title: {
         zh: "星海图 A1Z · 刚柔混合分拣（2×）",
         en: "Galaxea A1Z · Rigid & Soft Sorting (2×)"
@@ -132,7 +132,32 @@ window.SITE_DATA = {
   ],
 
   // 论文区：已公开到 arXiv 的论文使用论文 teaser 并附链接；在审论文展示方法总览图，点击可放大。
+  // 排序规则：按作者顺位（3作优先）+ 投稿时间最新（RSS 2027 置顶）排列：FastForward -> PaWAM -> Duo -> BiWAM。
   publications: [
+    {
+      id: "fastforward",
+      short: "FastForward",
+      teaser: {
+        thumb: "assets/figures/fastforward-arch-thumb.png",
+        full: "assets/figures/fastforward-arch.png",
+        alt: "FastForward overview: offline spline and prediction consistency stride selection with shared action targets across VLAs"
+      },
+      title: "FastForward: Faster Robot Manipulation Across VLAs with Shared Action Targets",
+      authors: "Yizhi Chen, Yuqi Yang, <strong>Junsen Zhang</strong>, Yongjie Zhu, Meng Wang, Binhua Zuo",
+      venue: "RSS 2027, under review"
+    },
+    {
+      id: "pawam",
+      short: "PaWAM",
+      teaser: {
+        thumb: "assets/figures/pawam-arch-thumb.png",
+        full: "assets/figures/pawam-arch.png",
+        alt: "PaWAM architecture: substage-guided and progress-aware world-action model for multi-stage manipulation"
+      },
+      title: "PaWAM: A Substage-Guided and Progress-Aware World-Action Model for Multi-Stage Manipulation",
+      authors: "Juyue Dong, Yizhi Chen, <strong>Junsen Zhang</strong>, Binhua Zuo",
+      venue: "CVPR 2027, under review"
+    },
     {
       id: "duo",
       short: "Duo",
@@ -164,30 +189,6 @@ window.SITE_DATA = {
         { label: "arXiv", href: "https://arxiv.org/abs/2612.01138" },
         { label: "PDF", href: "https://arxiv.org/pdf/2612.01138" }
       ]
-    },
-    {
-      id: "fastforward",
-      short: "FastForward",
-      teaser: {
-        thumb: "assets/figures/fastforward-arch-thumb.png",
-        full: "assets/figures/fastforward-arch.png",
-        alt: "FastForward overview: offline spline and prediction consistency stride selection with shared action targets across VLAs"
-      },
-      title: "FastForward: Faster Robot Manipulation Across VLAs with Shared Action Targets",
-      authors: "Yizhi Chen, Yuqi Yang, <strong>Junsen Zhang</strong>, Yongjie Zhu, Meng Wang, Binhua Zuo",
-      venue: "RSS 2027, under review"
-    },
-    {
-      id: "pawam",
-      short: "PaWAM",
-      teaser: {
-        thumb: "assets/figures/pawam-arch-thumb.png",
-        full: "assets/figures/pawam-arch.png",
-        alt: "PaWAM architecture: substage-guided and progress-aware world-action model for multi-stage manipulation"
-      },
-      title: "PaWAM: A Substage-Guided and Progress-Aware World-Action Model for Multi-Stage Manipulation",
-      authors: "Juyue Dong, Yizhi Chen, <strong>Junsen Zhang</strong>, Binhua Zuo",
-      venue: "CVPR 2027, under review"
     }
   ],
 
