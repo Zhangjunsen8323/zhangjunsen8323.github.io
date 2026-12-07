@@ -74,17 +74,17 @@ window.SITE_DATA = {
       }
     },
     {
-      id: "fold-box-bottle",
-      thumbVideo: "assets/demos/fold-box-bottle-thumb.mp4",
-      fullVideo: "assets/demos/fold-box-bottle.mp4",
-      poster: "assets/posters/fold-box-bottle.jpg",
+      id: "fold-box-rtc",
+      thumbVideo: "assets/demos/fold-box-rtc-thumb.mp4",
+      fullVideo: "assets/demos/fold-box-rtc.mp4",
+      poster: "assets/posters/fold-box-rtc.jpg",
       title: {
-        zh: "桌面双臂 · 水瓶折叠装箱",
-        en: "Tabletop Bimanual · Bottle Box Packing"
+        zh: "桌面双臂 · 礼盒连续折叠装箱（2×）",
+        en: "Tabletop Bimanual · Continuous Box Folding & Packing (2×)"
       },
       subtitle: {
-        zh: "历史观测网格 + 三次 Hermite 平滑 · 1× 实时 · 多物体顺序折叠装箱",
-        en: "History observation grid + cubic Hermite smoothing · 1× real-time · sequential packing"
+        zh: "π0.5 原生 RTC 异步推理 · 2× 加速 · 连续两轮折底、装箱、封顶零干预闭环",
+        en: "π0.5 native RTC async inference · 2× speed · two consecutive zero-intervention fold-pack-seal cycles"
       }
     },
     {
