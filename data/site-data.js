@@ -3,7 +3,7 @@ window.SITE_DATA = {
     name: { zh: "张俊森", en: "Junsen Zhang" },
     heroName: { zh: "张俊森 <span class=\"hero-en\">Junsen Zhang</span>", en: "Junsen Zhang <span class=\"hero-zh\">张俊森</span>" },
     email: "22671110@zju.edu.cn",
-    resumePdf: "assets/Junsen_Zhang_Resume.pdf?v=20261203f",
+    resumePdf: "",
     bio: {
       zh: [
         "浙江大学结构工程专业硕士生，研究方向聚焦于具身智能、双臂视觉-语言-动作模型（VLA）架构、轻量化世界动作模型（WAM）及面向真机系统的强化学习后训练。",
@@ -80,7 +80,7 @@ window.SITE_DATA = {
       poster: "assets/posters/fold-box-rtc.jpg",
       title: {
         zh: "桌面双臂 · 礼盒连续折叠装箱（2×）",
-        en: "Tabletop Bimanual · Continuous Box Folding & Packing (2×)"
+        en: "Tabletop Bimanual · Continuous Box Packing (2×)"
       },
       subtitle: {
         zh: "π0.5 原生 RTC 异步推理 · 2× 加速 · 连续两轮折底、装箱、封顶零干预闭环",

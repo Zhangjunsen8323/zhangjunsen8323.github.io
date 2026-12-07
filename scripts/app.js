@@ -36,8 +36,13 @@
 
     const navResume = document.getElementById("nav-resume");
     if (navResume) {
-      navResume.textContent = ui.navResume;
-      navResume.href = data.profile.resumePdf;
+      if (data.profile.resumePdf) {
+        navResume.textContent = ui.navResume;
+        navResume.href = data.profile.resumePdf;
+        navResume.style.display = "";
+      } else {
+        navResume.style.display = "none";
+      }
     }
 
     document.getElementById("hero-name").innerHTML = t(data.profile.heroName);
@@ -45,12 +50,16 @@
     const paragraphs = data.profile.bio[state.lang] || [];
     document.getElementById("hero-bio").innerHTML = paragraphs.map((p) => `<p>${p}</p>`).join("");
 
-    const linksEl = document.getElementById("profile-links");
-    linksEl.innerHTML = `
-      <a class="plink" href="${data.profile.resumePdf}" target="_blank" rel="noopener noreferrer">
+    const resumeLinkHtml = data.profile.resumePdf
+      ? `<a class="plink" href="${data.profile.resumePdf}" target="_blank" rel="noopener noreferrer">
         <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M14 4.5V14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2h5.5zm-3 0A1.5 1.5 0 0 1 9.5 3V1H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V4.5z"/><path d="M4.5 12.5A.5.5 0 0 1 5 12h3a.5.5 0 0 1 0 1H5a.5.5 0 0 1-.5-.5m0-2A.5.5 0 0 1 5 10h6a.5.5 0 0 1 0 1H5a.5.5 0 0 1-.5-.5m0-2A.5.5 0 0 1 5 8h6a.5.5 0 0 1 0 1H5a.5.5 0 0 1-.5-.5"/></svg>
         <span>${ui.cvLabel}</span>
-      </a>
+      </a>`
+      : "";
+
+    const linksEl = document.getElementById("profile-links");
+    linksEl.innerHTML = `
+      ${resumeLinkHtml}
       <a class="plink" href="mailto:${data.profile.email}">
         <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414zM0 4.697v7.104l5.803-3.558zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586zm3.436-.586L16 11.801V4.697z"/></svg>
         <span>${ui.emailLabel}</span>
