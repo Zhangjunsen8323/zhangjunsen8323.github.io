@@ -131,8 +131,7 @@ window.SITE_DATA = {
     }
   ],
 
-  // 论文区规则：已公开到 arXiv 的论文用论文 Figure 1（teaser）作缩略图并附链接；
-  // 尚未公开的论文只列文字（teaser 留空），公开后再补 teaser / links。
+  // 论文区：已公开到 arXiv 的论文使用论文 teaser 并附链接；在审论文展示方法总览图，点击可放大。
   publications: [
     {
       id: "duo",
@@ -169,6 +168,11 @@ window.SITE_DATA = {
     {
       id: "fastforward",
       short: "FastForward",
+      teaser: {
+        thumb: "assets/figures/fastforward-arch-thumb.png",
+        full: "assets/figures/fastforward-arch.png",
+        alt: "FastForward overview: offline spline and prediction consistency stride selection with shared action targets across VLAs"
+      },
       title: "FastForward: Faster Robot Manipulation Across VLAs with Shared Action Targets",
       authors: "Yizhi Chen, Yuqi Yang, <strong>Junsen Zhang</strong>, Yongjie Zhu, Meng Wang, Binhua Zuo",
       venue: "RSS 2027, under review"
@@ -176,6 +180,11 @@ window.SITE_DATA = {
     {
       id: "pawam",
       short: "PaWAM",
+      teaser: {
+        thumb: "assets/figures/pawam-arch-thumb.png",
+        full: "assets/figures/pawam-arch.png",
+        alt: "PaWAM architecture: substage-guided and progress-aware world-action model for multi-stage manipulation"
+      },
       title: "PaWAM: A Substage-Guided and Progress-Aware World-Action Model for Multi-Stage Manipulation",
       authors: "Juyue Dong, Yizhi Chen, <strong>Junsen Zhang</strong>, Binhua Zuo",
       venue: "CVPR 2027, under review"
