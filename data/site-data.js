@@ -7,11 +7,11 @@ window.SITE_DATA = {
     bio: {
       zh: [
         "浙江大学结构工程专业硕士生，研究方向聚焦于具身智能、双臂视觉-语言-动作模型（VLA）架构、轻量化世界动作模型（WAM）及面向真机系统的强化学习后训练。",
-        "2026 年 7–12 月在擎仓机器人（QuicRobot）具身智能算法团队实习，参与双臂 VLA 时空协同架构与跨策略全量微调、轻量化 WAM 因果建模与跨本体迁移，并主导离线 RECAP、在线残差 RL 与多轮 HG-DAgger 真机后训练，相关工作产出 3 篇 CVPR 2027 在审论文（PaWAM、Duo 与 BiWAM）。"
+        "2026 年 7–12 月在擎仓机器人（QuicRobot）具身智能算法团队实习，参与双臂 VLA 时空协同架构与跨策略全量微调、轻量化 WAM 因果建模与跨本体迁移，并主导离线 RECAP、在线残差 RL 与多轮 HG-DAgger 真机后训练，相关工作产出 1 篇 RSS 2027 在审论文（FastForward）与 3 篇 CVPR 2027 在审论文（PaWAM、Duo 与 BiWAM）。"
       ],
       en: [
         "I am an M.Sc. student in Structural Engineering at Zhejiang University working on Embodied AI, bimanual Vision-Language-Action (VLA) architectures, lightweight World-Action Models (WAM), and reinforcement learning post-training for real robots.",
-        "Previously, I was an Embodied AI Algorithm Intern at QuicRobot (Jul–Dec 2026), where I co-developed bimanual VLA spatiotemporal architectures with cross-policy full fine-tuning and lightweight causal WAMs with cross-embodiment transfer, and led real-robot post-training via offline RECAP, online residual RL, and multi-round HG-DAgger. This work resulted in three CVPR 2027 submissions (PaWAM, Duo, and BiWAM)."
+        "Previously, I was an Embodied AI Algorithm Intern at QuicRobot (Jul–Dec 2026), where I co-developed bimanual VLA spatiotemporal architectures with cross-policy full fine-tuning and lightweight causal WAMs with cross-embodiment transfer, and led real-robot post-training via offline RECAP, online residual RL, and multi-round HG-DAgger. This work resulted in one RSS 2027 submission (FastForward) and three CVPR 2027 submissions (PaWAM, Duo, and BiWAM)."
       ]
     }
   },
@@ -132,6 +132,14 @@ window.SITE_DATA = {
   ],
 
   publications: [
+    {
+      id: "fastforward",
+      mediaType: "image",
+      mediaSrc: "assets/figures/fastforward-arch.png",
+      title: "FastForward: Faster Robot Manipulation Across VLAs with Shared Action Targets",
+      authors: "Yizhi Chen, Yuqi Yang, <strong>Junsen Zhang</strong>, Yongjie Zhu, Meng Wang, Binhua Zuo",
+      venue: "RSS 2027, under review"
+    },
     {
       id: "pawam",
       mediaType: "image",
