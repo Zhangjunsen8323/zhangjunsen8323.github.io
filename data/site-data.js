@@ -3,7 +3,7 @@ window.SITE_DATA = {
     name: { zh: "张俊森", en: "Junsen Zhang" },
     heroName: { zh: "张俊森 <span class=\"hero-en\">Junsen Zhang</span>", en: "Junsen Zhang <span class=\"hero-zh\">张俊森</span>" },
     email: "22671110@zju.edu.cn",
-    resumePdf: "",
+    resumePdf: "assets/Junsen_Zhang_Resume.pdf?v=20261207g",
     bio: {
       zh: [
         "浙江大学结构工程专业硕士生，研究方向聚焦于具身智能、双臂视觉-语言-动作模型（VLA）架构、轻量化世界动作模型（WAM）及面向真机系统的强化学习后训练。",
@@ -195,47 +195,47 @@ window.SITE_DATA = {
   work: [
     {
       title: {
-        zh: "双臂 VLA 时空协同架构与后训练",
-        en: "Bimanual VLA Spatiotemporal Architecture & Post-Training"
+        zh: "双臂 VLA 时空协同架构",
+        en: "Bimanual VLA Spatiotemporal Coordination"
       },
       desc: {
-        zh: "定位 FLOWER 双流跨臂门控退化（50.15%→47.46%），参与设计共享 VLM + Flow Matching 下的左右臂独立 Token 与对称块因果掩码；经等算力 5 档动作粒度消融确立物理分臂（7+7）最优配置，RoboTwin 提至 62.70%、RoboDojo 综合分由 4.89 提至 7.07（+44.6%）；解冻 VLM 全量微调并将分臂协同机制迁移至 π0.5，使 RoboTwin 由 58.35% 提至 67.37%；主导双流跨臂 DINOv2+DiT 真机落地，柔性/刚性物体分拣达 90.0% / 83.8%。",
-        en: "Diagnosed cross-arm gating degradation in FLOWER (50.15%→47.46%) and co-designed split left/right arm tokens and symmetric block-causal masking on a shared VLM + Flow Matching backbone. Equal-FLOPs ablations across 5 action-token granularities established arm-wise splitting (7+7) as optimal, lifting RoboTwin to 62.70% and RoboDojo overall score from 4.89 to 7.07 (+44.6%). Transferred the split-arm coordination mechanism to π0.5 with full VLM fine-tuning (RoboTwin 58.35% → 67.37%), and led real-robot deployment of dual-stream DINOv2+DiT reaching 90.0% deformable and 83.8% rigid sorting."
+        zh: "定位 FLOWER 跨臂门控退化，参与设计物理分臂（7+7）独立 Token 与对称块因果掩码，并将协同机制迁移至 π0.5 全量微调（RoboTwin 67.37%、RoboDojo +44.6%）；主导双流 DINOv2+DiT 真机落地，柔/刚性分拣达 90.0% / 83.8%。",
+        en: "Diagnosed cross-arm gating degradation in FLOWER and co-designed arm-wise (7+7) action tokens with symmetric block-causal masking, transferring it to full fine-tuning on π0.5 (67.37% on RoboTwin, +44.6% on RoboDojo) and dual-stream DINOv2+DiT real-robot sorting (90.0% deformable / 83.8% rigid)."
       },
       meta: "π0.5 · FLOWER · DINOv2+DiT · Flow Matching"
     },
     {
       title: {
-        zh: "轻量化世界动作模型（WAM）设计与跨本体迁移",
-        en: "Lightweight World-Action Models (WAM) & Cross-Embodiment Transfer"
+        zh: "轻量化世界动作模型（WAM）",
+        en: "Lightweight World-Action Models (WAM)"
       },
       desc: {
-        zh: "BiWAM 经对照消融排除旁路 JEPA，参与构建内嵌末端 ROI 池化与 Outcome Token 的动作-结果交错掩码架构，负责以零学习率梯度预检与梯度尖峰跳过解决训练崩溃，RoboTwin 达 60.24%（抗扰较基线 +11.54pp），去零填充单臂迁移 LIBERO-Plus 扰动集达 63.29%；PaWAM 参与研发基于 B 样条速率分段、因果可学习 Progress Query 与 2 步未来潜特征预测的 0.5B 单流模型，负责多基线训练对齐与真机验证，柔性物体分拣由同量级基线 22.5% 提至 72.5%（与 π0.5 的 71.3% 持平）且同卡时延仅为其 28%，长程折叠装箱达 80.0%（支持扰动后回退重做）。",
-        en: "For BiWAM, ruled out auxiliary JEPA via controlled ablations, co-built an action-outcome interleaved masking architecture embedding end-effector ROI pooling and Outcome Tokens, and resolved training collapse with zero-LR gradient prechecks and gradient spike skipping, reaching 60.24% on RoboTwin (+11.54pp robustness over baseline) and 63.29% on LIBERO-Plus perturbations via zero-padding-free single-arm transfer. For PaWAM, co-developed a 0.5B single-stream model with B-spline speed segmentation, causal learnable Progress Queries, and 2-step future latent prediction, and led multi-baseline training alignment and real-robot evaluation, lifting deformable sorting from a 22.5% same-scale baseline to 72.5% (matching π0.5's 71.3%) at 28% of its same-GPU latency, and reaching 80.0% on long-horizon box packing with step-back perturbation recovery."
+        zh: "参与研发 BiWAM 动作-结果交错因果掩码与 PaWAM 进度感知潜特征前瞻架构，以梯度预检跳过解决训练崩溃；BiWAM 在 RoboTwin 达 60.24%（单臂迁移 LIBERO-Plus 63.29%），0.5B PaWAM 柔性分拣 72.5% 且时延仅为 π0.5 的 28%。",
+        en: "Co-developed BiWAM's action-outcome interleaved masking and PaWAM's progress-aware latent prediction while resolving training collapse via gradient prechecks. BiWAM reaches 60.24% on RoboTwin (63.29% on single-arm LIBERO-Plus), and 0.5B PaWAM achieves 72.5% deformable sorting at 28% of π0.5's latency."
       },
       meta: "BiWAM · PaWAM · RoboTwin · LIBERO-Plus"
     },
     {
       title: {
-        zh: "离线 RECAP 与在线残差 RL",
-        en: "Offline RECAP & Online Residual RL"
+        zh: "RL 与闭环模仿学习后训练",
+        en: "RL & Closed-Loop Imitation Post-Training"
       },
       desc: {
-        zh: "构建 2 折交叉验证 Two-Hot 分布型价值网并剔除死区悬停帧偏置进行离线 RECAP，使富接触精密插装由 15.0% 提至 52.5%，开启底层死区补偿后进一步达 87.5%；设计五档速度条件与流匹配 CFG 外推，使面单朝下需翻面包裹分拣稳态达 540 件/h（100 包连续长测成功率 84%，无干预峰值 678 件/h）；基于冻结 DINOv2 构建跨策略通用 256D 状态表征，结合轨迹时间重参数化（LCB 调速）与动作块末端 Smoothstep 残差，以 TD3+BC 与 10 头悲观 Critic 集成抑制 Q 值高估，使动作抖动由 6.9° 压至 1.05°、单件周期由 8.4s 缩至 6.9s（峰值吞吐 +68.9%）。",
-        en: "Built a 2-fold cross-validated Two-Hot distributional value net and filtered deadband hover-frame bias for offline RECAP, lifting contact-rich precision insertion from 15.0% to 52.5%, and further to 87.5% with low-level deadband compensation. Designed 5-level speed conditioning with Flow-Matching CFG extrapolation, achieving 540 pkg/h steady-state sorting for face-down parcels (84% success across a 100-parcel continuous test, 678 pkg/h zero-intervention peak). Built a policy-agnostic 256D frozen DINOv2 state representation combining LCB trajectory time reparameterization and action-chunk-tail Smoothstep residuals via TD3+BC with a 10-head pessimistic critic ensemble to suppress Q-value overestimation, reducing action jitter from 6.9° to 1.05° and single-item cycle time from 8.4s to 6.9s (+68.9% peak throughput)."
+        zh: "构建 Two-Hot 价值网离线 RECAP 与速度条件 CFG（精密插装 15.0%→87.5%，翻面分拣 540 件/h）；设计 256D DINOv2 状态表征 TD3+BC 在线残差 RL（吞吐 +68.9%）；结合空间池化历史帧与多轮 HG-DAgger，长程折盒提至 82.5%（π0.5 达 88.9%）。",
+        en: "Built Two-Hot offline RECAP with speed-conditioned CFG (precision insertion 15.0% → 87.5%, 540 pkg/h sorting), 256D frozen-DINOv2 TD3+BC online residual RL (+68.9% peak throughput), and spatially pooled observation history with multi-round HG-DAgger lifting long-horizon box packing to 82.5% (88.9% on π0.5)."
       },
-      meta: "RECAP · Two-Hot · TD3+BC · Critic Ensemble"
+      meta: "RECAP · TD3+BC · HG-DAgger · CFG"
     },
     {
       title: {
-        zh: "历史观测建模与多轮 HG-DAgger",
-        en: "History Observation Modeling & Multi-Round HG-DAgger"
+        zh: "跨架构 VLA 离线动作加速",
+        en: "Model-Agnostic Offline VLA Acceleration"
       },
       desc: {
-        zh: "定位动作历史引发的 copycat 捷径，改用 9 帧 4×4 空间池化与历史帧 Dropout，引入三次 Hermite 平滑正则消除多物体顺序装箱跳变；仅对纠偏段回传损失进行多轮 HG-DAgger，使长程折叠装箱无干预成功率在轻量策略上由 30.0% 提至 82.5%，迁移至 π0.5 达 88.9%。",
-        en: "Identified copycat shortcuts caused by action history, replaced them with a 9-frame 4×4 spatially pooled observation grid and history-frame dropout, and introduced cubic Hermite smoothing regularization to eliminate motion jumps in sequential multi-object box packing. Ran multi-round HG-DAgger backpropagating loss only on human-correction segments, raising zero-intervention long-horizon box-packing success from 30.0% to 82.5% on a lightweight policy and reaching 88.9% when transferred to π0.5."
+        zh: "参与提出保留全量观测的离线共享变步长监督框架 FastForward，联合局部三次 B 样条几何/夹爪约束与轻量 ACT 跨视角预测一致性实现零推理开销加速；零改源码适配 12 组异构 VLA 与 BAKU，RoboTwin 中位提速 1.45× 且终局成功率 +2.9pp。",
+        en: "Co-developed FastForward, a model-agnostic offline variable-stride supervision framework combining local cubic B-spline/gripper bounds with lightweight ACT cross-view prediction consistency for zero-overhead speedup. Transfers without architectural changes across 12 VLA configs and BAKU (1.45× median speedup, +2.9pp terminal success on RoboTwin)."
       },
-      meta: "HG-DAgger · Spatial Pooling · Hermite Reg"
+      meta: "FastForward · B-Spline · ACT Consistency · Cross-VLA"
     }
   ],
 
