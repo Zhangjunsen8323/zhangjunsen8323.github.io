@@ -333,6 +333,20 @@ html[data-theme="dark"] .pub-thumb.is-video {
   background: var(--bg-2);
 }
 
+/* 未公开论文：简称占位块，保持与有图条目左列对齐 */
+.pub-thumb.is-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-2);
+  border-style: dashed;
+  color: var(--muted);
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  cursor: default;
+}
+
 .pub-thumb img {
   width: 100%;
   height: 100%;
@@ -377,6 +391,24 @@ html[data-theme="dark"] .pub-thumb.is-video {
   font-size: 14px;
   font-style: italic;
   color: var(--accent);
+}
+
+.pub-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin: 6px 0 0;
+  font-size: 14px;
+}
+
+.pub-links a {
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.pub-links a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 /* ---------- 代表工作 2x2 ---------- */
@@ -554,6 +586,9 @@ main {
   }
   .pub-thumb {
     max-width: 300px;
+  }
+  .pub-thumb.is-placeholder {
+    display: none;
   }
   .exp-list li {
     gap: 4px;

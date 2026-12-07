@@ -78,7 +78,7 @@
     grid.querySelectorAll("[data-demo-id]").forEach((card) => {
       const openDemo = () => {
         const demo = data.demos.find((x) => x.id === card.dataset.demoId);
-        if (demo) openModal({ type: "video", title: t(demo.title), subtitle: "", src: demo.fullVideo, poster: demo.poster });
+        if (demo) openModal({ type: "video", title: t(demo.title), subtitle: t(demo.subtitle), src: demo.fullVideo, poster: demo.poster });
       };
       card.addEventListener("click", openDemo);
       card.addEventListener("keydown", (e) => {
@@ -97,19 +97,25 @@
     const list = document.getElementById("pub-list");
     list.innerHTML = data.publications
       .map((p) => {
-        const mediaHtml =
-          p.mediaType === "video"
-            ? `<video src="${p.mediaSrc}" poster="${p.poster}" muted loop playsinline autoplay preload="metadata"></video>`
-            : `<img src="${p.mediaSrc}" alt="${p.title}" loading="lazy" />`;
+        // 已公开论文：teaser 缩略图（可点击放大）；未公开论文：仅显示简称占位，不放任何论文图
+        const thumbHtml = p.teaser
+          ? `<button class="pub-thumb" type="button" data-pub-id="${p.id}" aria-label="${p.short} teaser">
+          <img src="${p.teaser.thumb}" alt="${p.teaser.alt}" loading="lazy" />
+        </button>`
+          : `<div class="pub-thumb is-placeholder" aria-hidden="true"><span>${p.short}</span></div>`;
+        const linksHtml = (p.links || []).length
+          ? `<p class="pub-links">${p.links
+              .map((l) => `<a href="${l.href}" target="_blank" rel="noopener noreferrer">[${l.label}]</a>`)
+              .join("")}</p>`
+          : "";
         return `
       <li class="pub">
-        <button class="pub-thumb ${p.mediaType === "video" ? "is-video" : ""}" type="button" data-pub-id="${p.id}">
-          ${mediaHtml}
-        </button>
+        ${thumbHtml}
         <div class="pub-body">
           <h3 class="pub-title">${p.title}</h3>
           <p class="pub-authors">${p.authors}</p>
           <p class="pub-venue">${p.venue}</p>
+          ${linksHtml}
         </div>
       </li>`;
       })
@@ -118,7 +124,7 @@
     list.querySelectorAll("[data-pub-id]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const p = data.publications.find((x) => x.id === btn.dataset.pubId);
-        if (p) openModal({ type: p.mediaType, title: p.title, subtitle: p.venue, src: p.mediaSrc, poster: p.poster });
+        if (p && p.teaser) openModal({ type: "image", title: p.title, subtitle: p.venue, src: p.teaser.full, alt: p.teaser.alt });
       });
     });
   }
@@ -167,7 +173,7 @@
       const v = media.querySelector("video");
       if (v) v.play().catch(() => {});
     } else {
-      media.innerHTML = `<img src="${item.src}" alt="${item.title}" />`;
+      media.innerHTML = `<img src="${item.src}" alt="${item.alt || item.title}" />`;
     }
     modal.classList.remove("hidden");
   }

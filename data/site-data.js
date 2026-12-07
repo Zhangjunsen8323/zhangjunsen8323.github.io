@@ -131,37 +131,53 @@ window.SITE_DATA = {
     }
   ],
 
+  // 论文区规则：已公开到 arXiv 的论文用论文 Figure 1（teaser）作缩略图并附链接；
+  // 尚未公开的论文只列文字（teaser 留空），公开后再补 teaser / links。
   publications: [
     {
+      id: "duo",
+      short: "Duo",
+      teaser: {
+        thumb: "assets/figures/duo-teaser-thumb.png",
+        full: "assets/figures/duo-teaser.png",
+        alt: "Duo teaser: combined vs. separate vs. Duo bimanual action generation with cross-arm attention"
+      },
+      title: "Duo: Towards Spatiotemporal Action Coordination in Bimanual Policies",
+      authors: "Zhimu Zhou, Yuqi Yang, Yixin Lin, <strong>Junsen Zhang</strong>, Jian Zhao, Jiayu Zhong, Jiaxun Sun, Bingxin Wang, Binhua Zuo, Bo Zhao",
+      venue: "arXiv 2026 · CVPR 2027, under review",
+      links: [
+        { label: "arXiv", href: "https://arxiv.org/abs/2611.32108" },
+        { label: "PDF", href: "https://arxiv.org/pdf/2611.32108" }
+      ]
+    },
+    {
+      id: "biwam",
+      short: "BiWAM",
+      teaser: {
+        thumb: "assets/figures/biwam-teaser-thumb.jpg",
+        full: "assets/figures/biwam-teaser.jpg",
+        alt: "BiWAM at a glance: bimanual state learning, action-conditioned consequences, and causal consequence-action interaction"
+      },
+      title: "BiWAM: A Lightweight Bimanual World-Action Model with Causal Interaction Modeling",
+      authors: "Hongming Fu, Yuqi Yang, Zhimu Zhou, <strong>Junsen Zhang</strong>, Yixin Lin, Binhua Zuo, Bo Zhao",
+      venue: "arXiv 2026 · CVPR 2027, under review",
+      links: [
+        { label: "arXiv", href: "https://arxiv.org/abs/2612.01138" },
+        { label: "PDF", href: "https://arxiv.org/pdf/2612.01138" }
+      ]
+    },
+    {
       id: "fastforward",
-      mediaType: "image",
-      mediaSrc: "assets/figures/fastforward-arch.png",
+      short: "FastForward",
       title: "FastForward: Faster Robot Manipulation Across VLAs with Shared Action Targets",
       authors: "Yizhi Chen, Yuqi Yang, <strong>Junsen Zhang</strong>, Yongjie Zhu, Meng Wang, Binhua Zuo",
       venue: "RSS 2027, under review"
     },
     {
       id: "pawam",
-      mediaType: "image",
-      mediaSrc: "assets/figures/pawam-arch.png",
+      short: "PaWAM",
       title: "PaWAM: A Substage-Guided and Progress-Aware World-Action Model for Multi-Stage Manipulation",
       authors: "Juyue Dong, Yizhi Chen, <strong>Junsen Zhang</strong>, Binhua Zuo",
-      venue: "CVPR 2027, under review"
-    },
-    {
-      id: "duo",
-      mediaType: "image",
-      mediaSrc: "assets/figures/duo-arch.png",
-      title: "Duo: Towards Spatiotemporal Action Coordination in Bimanual Policies",
-      authors: "Zhimu Zhou, Yuqi Yang, Yixin Lin, <strong>Junsen Zhang</strong>, Jian Zhao, Jiayu Zhong, Jiaxun Sun, Bingxin Wang, Binhua Zuo, Bo Zhao",
-      venue: "CVPR 2027, under review"
-    },
-    {
-      id: "biwam",
-      mediaType: "image",
-      mediaSrc: "assets/figures/biwam-arch.png",
-      title: "BiWAM: A Lightweight Bimanual World-Action Model with Causal Interaction Modeling",
-      authors: "Hongming Fu, Yuqi Yang, Zhimu Zhou, <strong>Junsen Zhang</strong>, Yixin Lin, Binhua Zuo, Bo Zhao",
       venue: "CVPR 2027, under review"
     }
   ],
