@@ -3,7 +3,7 @@ window.SITE_DATA = {
     name: { zh: "张俊森", en: "Junsen Zhang" },
     heroName: { zh: "张俊森 <span class=\"hero-en\">Junsen Zhang</span>", en: "Junsen Zhang <span class=\"hero-zh\">张俊森</span>" },
     email: "22671110@zju.edu.cn",
-    resumePdf: "assets/Junsen_Zhang_Resume.pdf?v=20261208a",
+    resumePdf: "assets/Junsen_Zhang_Resume.pdf?v=20261208b",
     bio: {
       zh: [
         "浙江大学结构工程专业硕士生，研究方向聚焦于具身智能、双臂视觉-语言-动作模型（VLA）架构、轻量化世界动作模型（WAM）及面向真机系统的强化学习后训练。",
