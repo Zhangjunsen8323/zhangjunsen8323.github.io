@@ -79,12 +79,12 @@ window.SITE_DATA = {
       fullVideo: "assets/demos/fold-box-toy383.mp4?v=20261216e",
       poster: "assets/posters/fold-box-toy383.jpg?v=20261216e",
       title: {
-        zh: "桌面双臂 · 玩具装箱",
-        en: "Bimanual · Packing a Toy"
+        zh: "折盒装箱 - 玩具",
+        en: "Box Packing - Toy"
       },
       subtitle: {
-        zh: "1× 原速 · 双臂撑开纸箱、放入玩具，再折叠箱盖",
-        en: "1× real time · The arms open a box, place the toy inside, and fold the flaps shut."
+        zh: "1× 原速 · 撑开纸箱、放入玩具，再折叠箱盖",
+        en: "1× real time · The robot opens the box, places the toy inside, and folds the flaps shut."
       }
     },
     {
@@ -93,8 +93,8 @@ window.SITE_DATA = {
       fullVideo: "assets/demos/fold-box-rtc.mp4",
       poster: "assets/posters/fold-box-rtc.jpg",
       title: {
-        zh: "桌面双臂 · 连续折盒装箱（倍速）",
-        en: "Bimanual · Box Packing (Sped up)"
+        zh: "折盒装箱 - 礼品（倍速）",
+        en: "Box Packing - Gifts (Sped up)"
       },
       subtitle: {
         zh: "倍速播放 · π0.5 搭配 RTC 异步推理，连续两轮完成折底、装箱和合盖",
@@ -107,12 +107,12 @@ window.SITE_DATA = {
       fullVideo: "assets/demos/fold-box-two-items.mp4?v=20261216c",
       poster: "assets/posters/fold-box-two-items.jpg",
       title: {
-        zh: "双臂折盒装箱 · 两件物品",
-        en: "Bimanual · Packing Two Items"
+        zh: "折盒装箱 - 未预折纸箱",
+        en: "Box Packing - No Pre-folding"
       },
       subtitle: {
-        zh: "1× 原速片段 · 无人工接管。双臂撑开纸箱并折好箱底，左臂扶箱，右臂依次装入两件物品，随后双臂折下箱盖并移走纸箱。",
-        en: "1× real time · Excerpt from a run without human intervention. The arms open the box and fold its base. The left arm steadies the box while the right loads two items. Both arms then fold the flaps down and slide the box aside."
+        zh: "1× 原速片段 · 无人工接管。机器人从未经预折的扁平纸箱开始，依次完成撑箱、折底、装入两件物品、合盖与移箱。",
+        en: "1× real time · Excerpt from a run without human intervention. Starting with a flat carton that has never been folded, the robot opens it, folds the base, loads two items, folds the flaps down, and slides the box aside."
       }
     },
     {
