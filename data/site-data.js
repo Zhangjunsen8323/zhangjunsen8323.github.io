@@ -76,15 +76,15 @@ window.SITE_DATA = {
     {
       id: "fold-box-two-items",
       thumbVideo: "assets/demos/fold-box-two-items-thumb.mp4",
-      fullVideo: "assets/demos/fold-box-two-items.mp4",
+      fullVideo: "assets/demos/fold-box-two-items.mp4?v=20261216c",
       poster: "assets/posters/fold-box-two-items.jpg",
       title: {
         zh: "双臂折盒装箱 · 两件物品",
         en: "Bimanual · Packing Two Items"
       },
       subtitle: {
-        zh: "1× 原速 · 全程 1 分 49 秒，无人工接管。双臂撑开纸箱并折好箱底，左臂扶箱，右臂依次装入两件物品，随后双臂折下箱盖并移走纸箱。",
-        en: "1× real time · 1 min 49 sec without human intervention. The arms open the box and fold its base. The left arm steadies the box while the right loads two items. Both arms then fold the flaps down and slide the box aside."
+        zh: "1× 原速片段 · 无人工接管。双臂撑开纸箱并折好箱底，左臂扶箱，右臂依次装入两件物品，随后双臂折下箱盖并移走纸箱。",
+        en: "1× real time · Excerpt from a run without human intervention. The arms open the box and fold its base. The left arm steadies the box while the right loads two items. Both arms then fold the flaps down and slide the box aside."
       }
     },
     {
