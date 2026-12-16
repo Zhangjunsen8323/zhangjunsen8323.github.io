@@ -3,15 +3,15 @@ window.SITE_DATA = {
     name: { zh: "张俊森", en: "Junsen Zhang" },
     heroName: { zh: "张俊森 <span class=\"hero-en\">Junsen Zhang</span>", en: "Junsen Zhang <span class=\"hero-zh\">张俊森</span>" },
     email: "22671110@zju.edu.cn",
-    resumePdf: "assets/Junsen_Zhang_Resume.pdf?v=20261208b",
+    resumePdf: "assets/Junsen_Zhang_Resume.pdf?v=20261216a",
     bio: {
       zh: [
-        "浙江大学硕士生，研究方向聚焦于具身智能、双臂视觉-语言-动作模型（VLA）架构、轻量化世界动作模型（WAM）及面向真机系统的强化学习后训练。",
-        "2026 年 6–12 月在擎仓机器人（QuicRobot）具身智能算法团队实习，参与双臂 VLA 时空协同架构与跨策略全量微调、轻量化 WAM 因果建模与跨本体迁移，并主导离线 RECAP、在线残差 RL 与多轮 HG-DAgger 真机后训练，相关工作产出 1 篇 RSS 2027 在审论文（FastForward）与 3 篇 CVPR 2027 在审论文（PaWAM、Duo 与 BiWAM）。"
+        "我是浙江大学硕士研究生，研究方向包括真机策略后训练、双臂操作和视觉语言动作模型（VLA）。",
+        "2026 年 6 月至 12 月，我在擎仓机器人（QuicRobot）实习，与带教工程师共同负责双臂供包算法研发。我参与了基础模型选型、自研双臂 DiT 的架构迭代、真机部署和后训练。我们还将自研 DiT 应用于折盒装箱和螺丝插装。"
       ],
       en: [
-        "I am an M.Sc. student at Zhejiang University working on Embodied AI, bimanual Vision-Language-Action (VLA) architectures, lightweight World-Action Models (WAM), and reinforcement learning post-training for real robots.",
-        "Previously, I was an Embodied AI Algorithm Intern at QuicRobot (Jun–Dec 2026), where I co-developed bimanual VLA spatiotemporal architectures with cross-policy full fine-tuning and lightweight causal WAMs with cross-embodiment transfer, and led real-robot post-training via offline RECAP, online residual RL, and multi-round HG-DAgger. This work resulted in one RSS 2027 submission (FastForward) and three CVPR 2027 submissions (PaWAM, Duo, and BiWAM)."
+        "I’m a master’s student at Zhejiang University. I work on policy post-training for real robots, bimanual manipulation, and vision-language-action models (VLAs).",
+        "During my internship at QuicRobot from June to December 2026, my mentor and I developed the policies for a two-arm parcel feeding system. I worked on model selection, the design of our bimanual DiT, deployment, and post-training on real robots. We also adapted our DiT to box packing and screw insertion."
       ]
     }
   },
@@ -23,12 +23,12 @@ window.SITE_DATA = {
       fullVideo: "assets/demos/desktop-soft-feeding.mp4",
       poster: "assets/posters/desktop-soft-feeding.jpg",
       title: {
-        zh: "桌面双臂 · 柔性物体分拣",
-        en: "Tabletop Bimanual · Deformable Sorting"
+        zh: "双臂供包 · 软包翻面",
+        en: "Bimanual · Flipping Bags"
       },
       subtitle: {
-        zh: "DINOv2+DiT 双流分臂策略 · 1× 实时 · 真机盲测 90.0%（N=80）",
-        en: "Dual-stream DINOv2+DiT · 1× real-time · 90.0% real-robot success (N=80)"
+        zh: "1× 原速 · 双臂配合推送、翻转软包，将面单朝上的包裹送出",
+        en: "1× real time · The arms slide and flip soft parcels to deliver them label-side up."
       }
     },
     {
@@ -37,12 +37,12 @@ window.SITE_DATA = {
       fullVideo: "assets/demos/desktop-rigid-feeding.mp4",
       poster: "assets/posters/desktop-rigid-feeding.jpg",
       title: {
-        zh: "桌面双臂 · 刚性物体分拣",
-        en: "Tabletop Bimanual · Rigid Box Sorting"
+        zh: "双臂供包 · 硬包翻面",
+        en: "Bimanual · Flipping Boxes"
       },
       subtitle: {
-        zh: "DINOv2+DiT 双流分臂策略 · 1× 实时 · 全反面翻盒 10/10（整体 83.8%）",
-        en: "Dual-stream DINOv2+DiT · 1× real-time · 10/10 face-down flipping (83.8% overall)"
+        zh: "1× 原速 · 一只手臂推送纸箱，另一只手臂配合翻面并送出",
+        en: "1× real time · One arm pushes the box into position and the other helps flip and transfer it."
       }
     },
     {
@@ -51,12 +51,12 @@ window.SITE_DATA = {
       fullVideo: "assets/demos/piperx-conveyor-4k.mp4",
       poster: "assets/posters/piperx-conveyor-4k.jpg",
       title: {
-        zh: "PiPER-X · 传送带连续分拣",
-        en: "PiPER-X · Continuous Conveyor Sorting"
+        zh: "PiPER-X · 传送带连续供包",
+        en: "PiPER-X · Conveyor Feeding"
       },
       subtitle: {
-        zh: "PiPER-X 双臂动态传送带 · 1× 实时 · 连续自主分拣",
-        en: "PiPER-X bimanual dynamic conveyor · 1× real-time · continuous autonomous sorting"
+        zh: "1× 原速 · 双臂连续处理软包，将包裹送上传送带",
+        en: "1× real time · The two arms feed soft parcels onto a moving conveyor."
       }
     },
     {
@@ -65,12 +65,12 @@ window.SITE_DATA = {
       fullVideo: "assets/demos/a1z-conveyor-1118mg.mp4?v=20261207e",
       poster: "assets/posters/a1z-conveyor-1118mg.jpg?v=20261207e",
       title: {
-        zh: "星海图 A1Z · 刚柔混合分拣（2×）",
-        en: "Galaxea A1Z · Rigid & Soft Sorting (2×)"
+        zh: "星海图 A1Z · 软硬包混合供包（2×）",
+        en: "Galaxea A1Z · Mixed Parcels (2×)"
       },
       subtitle: {
-        zh: "星海图 A1Z · 2× 加速 · 4 分 25 秒一镜到底零干预连续分拣",
-        en: "Galaxea A1Z · 2× speed · 4m25s uncut zero-intervention continuous sorting"
+        zh: "2× 播放 · 连续处理软包和纸箱，原始录制时长 4 分 25 秒",
+        en: "2× playback · A continuous run with bags and boxes, recorded over 4 min 25 sec."
       }
     },
     {
@@ -79,12 +79,12 @@ window.SITE_DATA = {
       fullVideo: "assets/demos/fold-box-rtc.mp4",
       poster: "assets/posters/fold-box-rtc.jpg",
       title: {
-        zh: "桌面双臂 · 礼盒连续折叠装箱（2×）",
-        en: "Tabletop Bimanual · Continuous Box Packing (2×)"
+        zh: "桌面双臂 · 连续折盒装箱（2×）",
+        en: "Bimanual · Box Packing (2×)"
       },
       subtitle: {
-        zh: "π0.5 原生 RTC 异步推理 · 2× 加速 · 连续两轮折底、装箱、封顶零干预闭环",
-        en: "π0.5 native RTC async inference · 2× speed · two consecutive zero-intervention fold-pack-seal cycles"
+        zh: "2× 播放 · π0.5 搭配 RTC 异步推理，连续两轮完成折底、装箱和合盖",
+        en: "2× playback · With asynchronous RTC inference, π0.5 folds, fills, and closes two boxes in succession."
       }
     },
     {
@@ -93,12 +93,12 @@ window.SITE_DATA = {
       fullVideo: "assets/demos/fold-box-toy383.mp4",
       poster: "assets/posters/fold-box-toy383.jpg",
       title: {
-        zh: "桌面双臂 · 玩具折叠装箱",
-        en: "Tabletop Bimanual · Toy Box Packing"
+        zh: "桌面双臂 · 玩具装箱",
+        en: "Bimanual · Packing a Toy"
       },
       subtitle: {
-        zh: "多轮闭环 HG-DAgger · 1× 实时 · 无干预成功率 82.5%（π0.5 达 88.9%）",
-        en: "Multi-round HG-DAgger · 1× real-time · 82.5% zero-intervention (88.9% on π0.5)"
+        zh: "1× 原速 · 双臂撑开纸箱、放入玩具，再折叠箱盖",
+        en: "1× real time · The arms open a box, place the toy inside, and fold the flaps shut."
       }
     },
     {
@@ -108,11 +108,11 @@ window.SITE_DATA = {
       poster: "assets/posters/desktop-multi-object-sort.jpg",
       title: {
         zh: "桌面双臂 · 多物分类整理",
-        en: "Tabletop Bimanual · Multi-Object Sorting"
+        en: "Bimanual · Object Sorting"
       },
       subtitle: {
-        zh: "无语言视觉目标 LiLa-WAM · 1× 实时 · 纸杯/胶带/笔记本三类四件零干预",
-        en: "Language-free goal LiLa-WAM · 1× real-time · zero-intervention 4-item sorting"
+        zh: "1× 原速 · LiLa-WAM 根据视觉目标，将纸杯、胶带和笔记本分别放到指定区域",
+        en: "1× real time · LiLa-WAM uses a visual goal to sort a cup, tape rolls, and a notebook into separate areas."
       }
     },
     {
@@ -121,12 +121,12 @@ window.SITE_DATA = {
       fullVideo: "assets/demos/screw-single-hole-full.mp4",
       poster: "assets/posters/screw-single-hole-thumb.jpg",
       title: {
-        zh: "桌面单臂 · 精密螺栓插装",
-        en: "Tabletop Single-Arm · Precision Bolt Insertion"
+        zh: "桌面单臂 · 螺丝插装",
+        en: "Single Arm · Screw Insertion"
       },
       subtitle: {
-        zh: "离线 RECAP + 底层 1.5° 死区补偿 · 1× 实时 · 成功率 15.0% → 87.5%（N=40）",
-        en: "Offline RECAP + 1.5° deadband compensation · 1× real-time · 15.0% → 87.5% (N=40)"
+        zh: "1× 原速 · 双视角展示单臂夹取螺丝、对准孔位并插入的过程",
+        en: "1× real time · Two camera views show the arm picking up a screw, aligning it with the hole, and inserting it."
       }
     }
   ],
@@ -195,47 +195,69 @@ window.SITE_DATA = {
   work: [
     {
       title: {
-        zh: "双臂 VLA 时空协同架构",
-        en: "Bimanual VLA Spatiotemporal Coordination"
+        zh: "双臂供包与在线残差强化学习",
+        en: "Online Residual RL for Parcel Feeding"
       },
       desc: {
-        zh: "定位 FLOWER 跨臂门控退化，参与设计物理分臂（7+7）独立 Token 与对称块因果掩码，并将协同机制迁移至 π0.5 全量微调（RoboTwin 67.37%、RoboDojo +44.6%）；主导双流 DINOv2+DiT 真机落地，柔/刚性分拣达 90.0% / 83.8%。",
-        en: "Diagnosed cross-arm gating degradation in FLOWER and co-designed arm-wise (7+7) action tokens with symmetric block-causal masking, transferring it to full fine-tuning on π0.5 (67.37% on RoboTwin, +44.6% on RoboDojo) and dual-stream DINOv2+DiT real-robot sorting (90.0% deformable / 83.8% rigid)."
+        zh: "右臂放下包裹时，左臂已在推送下一件。我让残差策略微调双臂动作，每送达一件就记录奖励，回合继续。真机首次翻面成功率从 83% 提升至 92%，全时段有效吞吐提升 14.6%。",
+        en: "As the right arm releases a parcel, the left is already pushing the next one. I rewarded each delivery without ending the episode and trained a residual policy to adjust both arms’ actions. First-attempt flip success rose from 83% to 92%, and effective throughput over the full test period increased by 14.6%."
       },
-      meta: "π0.5 · FLOWER · DINOv2+DiT · Flow Matching"
+      meta: "Bimanual DiT · Residual RL"
     },
     {
       title: {
-        zh: "轻量化世界动作模型（WAM）",
-        en: "Lightweight World-Action Models (WAM)"
+        zh: "螺丝插装与离线后训练",
+        en: "Offline Post-Training for Screw Insertion"
       },
       desc: {
-        zh: "参与研发 BiWAM 动作-结果交错因果掩码与 PaWAM 进度感知潜特征前瞻架构，以梯度预检跳过解决训练崩溃；BiWAM 在 RoboTwin 达 60.24%（单臂迁移 LIBERO-Plus 63.29%），0.5B PaWAM 柔性分拣 72.5% 且时延仅为 π0.5 的 28%。",
-        en: "Co-developed BiWAM's action-outcome interleaved masking and PaWAM's progress-aware latent prediction while resolving training collapse via gradient prechecks. BiWAM reaches 60.24% on RoboTwin (63.29% on single-arm LIBERO-Plus), and 0.5B PaWAM achieves 72.5% deformable sorting at 28% of π0.5's latency."
+        zh: "对孔时，第二关节约 0.56° 的微调指令低于 1.5° 的响应阈值。我用同一批轨迹对比 RECAP 式微调和筛选式 BC，最终采用筛选式 BC，并调整关节控制死区。迭代前后，真机单颗完全入孔率从 15% 提升至 87.5%。",
+        en: "During alignment, joint 2 received corrections of about 0.56°, below its 1.5° response threshold. I compared RECAP-style fine-tuning with filtered behavior cloning on the same trajectories. After adopting filtered BC and adjusting the controller deadband, full insertion success per screw rose from 15% to 87.5%."
       },
-      meta: "BiWAM · PaWAM · RoboTwin · LIBERO-Plus"
+      meta: "Single-arm DiT · Filtered BC"
     },
     {
       title: {
-        zh: "RL 与闭环模仿学习后训练",
-        en: "RL & Closed-Loop Imitation Post-Training"
+        zh: "折盒装箱与 HG-DAgger 纠偏",
+        en: "Learning from Corrections in Box Packing"
       },
       desc: {
-        zh: "构建 Two-Hot 价值网离线 RECAP 与速度条件 CFG（精密插装 15.0%→87.5%，翻面分拣 540 件/h）；设计 256D DINOv2 状态表征 TD3+BC 在线残差 RL（吞吐 +68.9%）；结合空间池化历史帧与多轮 HG-DAgger，长程折盒提至 82.5%（π0.5 达 88.9%）。",
-        en: "Built Two-Hot offline RECAP with speed-conditioned CFG (precision insertion 15.0% → 87.5%, 540 pkg/h sorting), 256D frozen-DINOv2 TD3+BC online residual RL (+68.9% peak throughput), and spatially pooled observation history with multi-round HG-DAgger lifting long-horizon box packing to 82.5% (88.9% on π0.5)."
+        zh: "我让双臂策略结合过去 5 秒的画面区分撑箱、装入和合盖阶段，将 124 段真机纠偏数据与原始示教混合训练。对于人机交接的动作块，只监督人工操作段。真机全程自主完成率从 25% 提升至 80%。",
+        en: "I used five seconds of visual history to distinguish opening, filling, and closing a box. I mixed 124 correction segments with the original demonstrations. In action chunks spanning a handover, only human actions contributed to the loss. Fully autonomous completion rose from 25% to 80% on the robot."
       },
-      meta: "RECAP · TD3+BC · HG-DAgger · CFG"
+      meta: "DINO-DiT · HG-DAgger"
     },
     {
       title: {
-        zh: "跨架构 VLA 离线动作加速",
-        en: "Model-Agnostic Offline VLA Acceleration"
+        zh: "Duo · 双臂动作协同建模",
+        en: "Duo · Coordinating Two Arms"
       },
       desc: {
-        zh: "参与提出保留全量观测的离线共享变步长监督框架 FastForward，联合局部三次 B 样条几何/夹爪约束与轻量 ACT 跨视角预测一致性实现零推理开销加速；零改源码适配 12 组异构 VLA 与 BAKU，RoboTwin 中位提速 1.45× 且终局成功率 +2.9pp。",
-        en: "Co-developed FastForward, a model-agnostic offline variable-stride supervision framework combining local cubic B-spline/gripper bounds with lightweight ACT cross-view prediction consistency for zero-overhead speedup. Transfers without architectural changes across 12 VLA configs and BAKU (1.45× median speedup, +2.9pp terminal success on RoboTwin)."
+        zh: "从供包原型出发，我们将左右臂分别编码，再用共享动作头联合去噪。Duo 在 RoboTwin 2.0 仿真中的平均成功率为 62.70%，比原版 FLOWER 高 12.55 个百分点。每个时间步都用两个 Token 时，按左右臂分组比按关节和夹爪分组高 2.56 个百分点。",
+        en: "Building on our parcel feeding prototype, we encoded each arm separately and denoised both arms’ actions with a shared head. Duo averaged 62.70% success in RoboTwin 2.0, 12.55 percentage points above FLOWER. With two tokens per step, grouping by arm beat grouping by joints and grippers by 2.56 points."
       },
-      meta: "FastForward · B-Spline · ACT Consistency · Cross-VLA"
+      meta: "Duo · FLOWER · RoboTwin 2.0"
+    },
+    {
+      title: {
+        zh: "FastForward · 跨架构 VLA 动作提速",
+        en: "FastForward · Faster Manipulation Across VLAs"
+      },
+      desc: {
+        zh: "我们保留全部示教观测，离线调整动作采样间隔，供不同 VLA 复用。真机评测覆盖 3 个任务、8 个模型。原版和加速版都成功的测试中，平均执行时间缩短 26%。两版全量成功率分别为 68% 和 71%。",
+        en: "We kept every demonstration frame and varied the action sampling intervals offline so different VLAs could share the same targets. Across 3 real-world tasks and 8 models, execution took 26% less time on average in trials where both versions succeeded. Overall success was 68% for the originals and 71% for the accelerated versions."
+      },
+      meta: "FastForward · Shared Action Targets"
+    },
+    {
+      title: {
+        zh: "世界动作模型中的状态与进度预测",
+        en: "Predicting Future States and Task Progress"
+      },
+      desc: {
+        zh: "在 BiWAM 中，我们只让后续动作使用预测的视觉特征，RoboTwin 2.0 平均成功率从双向交互的 56.85% 提升至 60.24%。在 PaWAM 中，我提出复用策略特征判断阶段是否完成。真机折盒装箱时，PaWAM 与 π0.5 成功率均为 80%，前者单次推理延迟为后者的 28%。",
+        en: "In BiWAM, passing predicted visual features only to later actions raised mean success on RoboTwin 2.0 from 56.85% with bidirectional interaction to 60.24%. For PaWAM, I proposed reusing policy features to detect stage completion. In real box packing, PaWAM and π0.5 both achieved 80% success. PaWAM took 28% as long per inference."
+      },
+      meta: "BiWAM · PaWAM"
     }
   ],
 
@@ -282,11 +304,11 @@ window.SITE_DATA = {
       secExpTitle: "教育与经历"
     },
     en: {
-      nav: { demos: "Highlights", pubs: "Publications", work: "Work", exp: "Experience" },
+      nav: { demos: "Robot Demos", pubs: "Publications", work: "Work", exp: "Experience" },
       navResume: "CV (PDF)",
       cvLabel: "CV (PDF)",
       emailLabel: "22671110@zju.edu.cn",
-      secDemosTitle: "Highlights",
+      secDemosTitle: "Robot Demos",
       secPubTitle: "Publications",
       secWorkTitle: "Selected Work",
       secExpTitle: "Experience & Education"
