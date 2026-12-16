@@ -65,12 +65,12 @@ window.SITE_DATA = {
       fullVideo: "assets/demos/a1z-conveyor-1118mg.mp4?v=20261207e",
       poster: "assets/posters/a1z-conveyor-1118mg.jpg?v=20261207e",
       title: {
-        zh: "星海图 A1Z · 软硬包混合供包（2×）",
-        en: "Galaxea A1Z · Mixed Parcels (2×)"
+        zh: "星海图 A1Z · 软硬包混合供包（倍速）",
+        en: "Galaxea A1Z · Mixed Parcels (Sped up)"
       },
       subtitle: {
-        zh: "2× 播放 · 连续处理软包和纸箱，原始录制时长 4 分 25 秒",
-        en: "2× playback · A continuous run with bags and boxes, recorded over 4 min 25 sec."
+        zh: "倍速播放 · 连续处理软包和纸箱",
+        en: "Sped-up footage · A continuous run with bags and boxes."
       }
     },
     {
@@ -93,12 +93,12 @@ window.SITE_DATA = {
       fullVideo: "assets/demos/fold-box-rtc.mp4",
       poster: "assets/posters/fold-box-rtc.jpg",
       title: {
-        zh: "桌面双臂 · 连续折盒装箱（2×）",
-        en: "Bimanual · Box Packing (2×)"
+        zh: "桌面双臂 · 连续折盒装箱（倍速）",
+        en: "Bimanual · Box Packing (Sped up)"
       },
       subtitle: {
-        zh: "2× 播放 · π0.5 搭配 RTC 异步推理，连续两轮完成折底、装箱和合盖",
-        en: "2× playback · With asynchronous RTC inference, π0.5 folds, fills, and closes two boxes in succession."
+        zh: "倍速播放 · π0.5 搭配 RTC 异步推理，连续两轮完成折底、装箱和合盖",
+        en: "Sped-up footage · With asynchronous RTC inference, π0.5 folds, fills, and closes two boxes in succession."
       }
     },
     {
