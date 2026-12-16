@@ -46,6 +46,20 @@ window.SITE_DATA = {
       }
     },
     {
+      id: "piperx-conveyor-4k",
+      thumbVideo: "assets/demos/piperx-conveyor-4k-thumb.mp4",
+      fullVideo: "assets/demos/piperx-conveyor-4k.mp4",
+      poster: "assets/posters/piperx-conveyor-4k.jpg",
+      title: {
+        zh: "PiPER-X · 传送带连续供包",
+        en: "PiPER-X · Conveyor Feeding"
+      },
+      subtitle: {
+        zh: "1× 原速 · 双臂连续处理软包，将包裹送上传送带",
+        en: "1× real time · The two arms feed soft parcels onto a moving conveyor."
+      }
+    },
+    {
       id: "a1z-conveyor-1118mg",
       thumbVideo: "assets/demos/a1z-conveyor-1118mg-thumb.mp4?v=20261207e",
       fullVideo: "assets/demos/a1z-conveyor-1118mg.mp4?v=20261207e",
@@ -85,34 +99,6 @@ window.SITE_DATA = {
       subtitle: {
         zh: "1× 原速片段 · 无人工接管。双臂撑开纸箱并折好箱底，左臂扶箱，右臂依次装入两件物品，随后双臂折下箱盖并移走纸箱。",
         en: "1× real time · Excerpt from a run without human intervention. The arms open the box and fold its base. The left arm steadies the box while the right loads two items. Both arms then fold the flaps down and slide the box aside."
-      }
-    },
-    {
-      id: "fold-box-toy383",
-      thumbVideo: "assets/demos/fold-box-toy383-thumb.mp4",
-      fullVideo: "assets/demos/fold-box-toy383.mp4",
-      poster: "assets/posters/fold-box-toy383.jpg",
-      title: {
-        zh: "桌面双臂 · 玩具装箱",
-        en: "Bimanual · Packing a Toy"
-      },
-      subtitle: {
-        zh: "1× 原速 · 双臂撑开纸箱、放入玩具，再折叠箱盖",
-        en: "1× real time · The arms open a box, place the toy inside, and fold the flaps shut."
-      }
-    },
-    {
-      id: "piperx-conveyor-4k",
-      thumbVideo: "assets/demos/piperx-conveyor-4k-thumb.mp4",
-      fullVideo: "assets/demos/piperx-conveyor-4k.mp4",
-      poster: "assets/posters/piperx-conveyor-4k.jpg",
-      title: {
-        zh: "PiPER-X · 传送带连续供包",
-        en: "PiPER-X · Conveyor Feeding"
-      },
-      subtitle: {
-        zh: "1× 原速 · 双臂连续处理软包，将包裹送上传送带",
-        en: "1× real time · The two arms feed soft parcels onto a moving conveyor."
       }
     },
     {
