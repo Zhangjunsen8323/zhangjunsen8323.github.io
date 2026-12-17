@@ -79,8 +79,8 @@ window.SITE_DATA = {
       fullVideo: "assets/demos/fold-box-toy383.mp4?v=20261216e",
       poster: "assets/posters/fold-box-toy383.jpg?v=20261216e",
       title: {
-        zh: "折盒装箱 - 玩具",
-        en: "Box Packing - Toy"
+        zh: "折盒装箱 · 玩具",
+        en: "Box Packing · Toy"
       },
       subtitle: {
         zh: "1× 原速 · 撑开纸箱、放入玩具，再折叠箱盖",
@@ -93,8 +93,8 @@ window.SITE_DATA = {
       fullVideo: "assets/demos/fold-box-rtc.mp4",
       poster: "assets/posters/fold-box-rtc.jpg",
       title: {
-        zh: "折盒装箱 - 礼品（倍速）",
-        en: "Box Packing - Gifts (Sped up)"
+        zh: "折盒装箱 · 礼品（倍速）",
+        en: "Box Packing · Gifts (Sped up)"
       },
       subtitle: {
         zh: "倍速播放 · π0.5 搭配 RTC 异步推理，连续两轮完成折底、装箱和合盖",
@@ -107,8 +107,8 @@ window.SITE_DATA = {
       fullVideo: "assets/demos/fold-box-two-items.mp4?v=20261216c",
       poster: "assets/posters/fold-box-two-items.jpg",
       title: {
-        zh: "折盒装箱 - 未预折纸箱",
-        en: "Box Packing - No Pre-folding"
+        zh: "折盒装箱 · 未预折纸箱",
+        en: "Box Packing · No Pre-folding"
       },
       subtitle: {
         zh: "1× 原速片段 · 无人工接管。机器人从未经预折的扁平纸箱开始，依次完成撑箱、折底、装入两件物品、合盖与移箱。",
