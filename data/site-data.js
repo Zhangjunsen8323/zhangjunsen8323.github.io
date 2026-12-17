@@ -3,15 +3,15 @@ window.SITE_DATA = {
     name: { zh: "张俊森", en: "Junsen Zhang" },
     heroName: { zh: "张俊森 <span class=\"hero-en\">Junsen Zhang</span>", en: "Junsen Zhang <span class=\"hero-zh\">张俊森</span>" },
     email: "22671110@zju.edu.cn",
-    resumePdf: "assets/Junsen_Zhang_Resume.pdf?v=20261216a",
+    resumePdf: "assets/Junsen_Zhang_Resume.pdf?v=20261217a",
     bio: {
       zh: [
         "我是浙江大学硕士研究生，研究方向包括真机策略后训练、双臂操作和视觉语言动作模型（VLA）。",
-        "2026 年 6 月至 12 月，我在擎仓机器人（QuicRobot）实习，与带教工程师共同负责双臂供包算法研发。我参与了基础模型选型、自研双臂 DiT 的架构迭代、真机部署和后训练。我们还将自研 DiT 应用于折盒装箱和螺丝插装。"
+        "2026 年 6 月至 12 月，我在擎仓机器人（QuicRobot）实习，共同负责双臂供包策略研发与双臂 DiT 架构迭代，并负责供包、折盒装箱和螺丝插装的策略后训练。此外，我也参与了双臂动作协同建模、跨架构 VLA 动作提速和世界动作模型中的状态与进度预测研究。"
       ],
       en: [
         "I’m a master’s student at Zhejiang University. I work on policy post-training for real robots, bimanual manipulation, and vision-language-action models (VLAs).",
-        "During my internship at QuicRobot from June to December 2026, my mentor and I developed the policies for a two-arm parcel feeding system. I worked on model selection, the design of our bimanual DiT, deployment, and post-training on real robots. We also adapted our DiT to box packing and screw insertion."
+        "During my internship at QuicRobot from June to December 2026, I co-developed policies for a two-arm parcel feeding system and iterated on our bimanual DiT architecture, while handling policy post-training for parcel feeding, box packing, and screw insertion. I also contributed to bimanual action coordination, cross-VLA execution speedup, and state and progress prediction in world-action models."
       ]
     }
   },
