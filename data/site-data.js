@@ -3,7 +3,7 @@ window.SITE_DATA = {
     name: { zh: "张俊森", en: "Junsen Zhang" },
     heroName: { zh: "张俊森 <span class=\"hero-en\">Junsen Zhang</span>", en: "Junsen Zhang <span class=\"hero-zh\">张俊森</span>" },
     email: "22671110@zju.edu.cn",
-    resumePdf: "assets/Junsen_Zhang_Resume.pdf?v=20261217a",
+    resumePdf: "assets/Junsen_Zhang_Resume.pdf?v=20261225a",
     bio: {
       zh: [
         "我是浙江大学硕士研究生，研究方向包括真机策略后训练、双臂操作和视觉语言动作模型（VLA）。",
@@ -74,6 +74,34 @@ window.SITE_DATA = {
       }
     },
     {
+      id: "lemo-rua-sim",
+      thumbVideo: "assets/demos/lemo-rua-sim-thumb.mp4?v=20261225a",
+      fullVideo: "assets/demos/lemo-rua-sim.mp4?v=20261225a",
+      poster: "assets/posters/lemo-rua-sim.jpg?v=20261225a",
+      title: {
+        zh: "双臂供包 · Fast-RUA 仿真",
+        en: "Bimanual · Fast-RUA Simulation"
+      },
+      subtitle: {
+        zh: "基于 Agent OS + SAM3 + 量化 Fast-RUA-4B 的双臂连续供包仿真闭环",
+        en: "Closed-loop bimanual continuous parcel feeding in simulation with Agent OS, SAM3, and quantized Fast-RUA-4B."
+      }
+    },
+    {
+      id: "screw-single-hole",
+      thumbVideo: "assets/demos/screw-single-hole-thumb.mp4",
+      fullVideo: "assets/demos/screw-single-hole-full.mp4",
+      poster: "assets/posters/screw-single-hole-thumb.jpg",
+      title: {
+        zh: "桌面单臂 · 螺丝插装",
+        en: "Single Arm · Screw Insertion"
+      },
+      subtitle: {
+        zh: "1× 原速 · 双视角展示单臂夹取螺丝、对准孔位并插入的过程",
+        en: "1× real time · Two camera views show the arm picking up a screw, aligning it with the hole, and inserting it."
+      }
+    },
+    {
       id: "fold-box-toy383",
       thumbVideo: "assets/demos/fold-box-toy383-thumb.mp4?v=20261216e",
       fullVideo: "assets/demos/fold-box-toy383.mp4?v=20261216e",
@@ -113,20 +141,6 @@ window.SITE_DATA = {
       subtitle: {
         zh: "1× 原速片段 · 无人工接管。机器人从未经预折的扁平纸箱开始，依次完成撑箱、折底、装入两件物品、合盖与移箱。",
         en: "1× real time · Excerpt from a run without human intervention. Starting with a flat carton that has never been folded, the robot opens it, folds the base, loads two items, folds the flaps down, and slides the box aside."
-      }
-    },
-    {
-      id: "screw-single-hole",
-      thumbVideo: "assets/demos/screw-single-hole-thumb.mp4",
-      fullVideo: "assets/demos/screw-single-hole-full.mp4",
-      poster: "assets/posters/screw-single-hole-thumb.jpg",
-      title: {
-        zh: "桌面单臂 · 螺丝插装",
-        en: "Single Arm · Screw Insertion"
-      },
-      subtitle: {
-        zh: "1× 原速 · 双视角展示单臂夹取螺丝、对准孔位并插入的过程",
-        en: "1× real time · Two camera views show the arm picking up a screw, aligning it with the hole, and inserting it."
       }
     }
   ],
@@ -206,14 +220,14 @@ window.SITE_DATA = {
     },
     {
       title: {
-        zh: "螺丝插装与离线后训练",
-        en: "Offline Post-Training for Screw Insertion"
+        zh: "离线 RECAP 价值建模与后训练",
+        en: "Offline RECAP Value Modeling & Post-Training"
       },
       desc: {
-        zh: "对孔时，第二关节约 0.56° 的微调指令低于 1.5° 的响应阈值。我用同一批轨迹对比 RECAP 式微调和筛选式 BC，最终采用筛选式 BC，并调整关节控制死区。迭代前后，真机单颗完全入孔率从 15% 提升至 87.5%。",
-        en: "During alignment, joint 2 received corrections of about 0.56°, below its 1.5° response threshold. I compared RECAP-style fine-tuning with filtered behavior cloning on the same trajectories. After adopting filtered BC and adjusting the controller deadband, full insertion success per screw rose from 15% to 87.5%."
+        zh: "在供包中将分布型价值网络改为基于单包轨迹预测剩余耗时，同抓取阶段区分快慢的 AUC 达 0.76，据此估计动作优势微调 Duo 策略。在螺丝插装中结合离线死区回放对比优势条件微调与筛选式 BC，最终采用保留自主运动片段的筛选式 BC 并协同调整关节控制死区，真机完全入孔率从 15% 提升至 87.5%。",
+        en: "For parcel feeding, I adapted a distributional value network to predict remaining time on single-parcel trajectories (0.76 AUC for separating fast and slow grasps within the same stage) and used the advantage estimates to fine-tune Duo. For screw insertion, I compared advantage-conditioned fine-tuning with filtered BC via offline deadband replay, adopted filtered BC with autonomous motion segments alongside controller deadband tuning, and raised real-robot full insertion rate from 15% to 87.5%."
       },
-      meta: "Single-arm DiT · Filtered BC"
+      meta: "RECAP · Value Modeling · Filtered BC"
     },
     {
       title: {
@@ -239,14 +253,14 @@ window.SITE_DATA = {
     },
     {
       title: {
-        zh: "FastForward · 跨架构 VLA 动作提速",
-        en: "FastForward · Faster Manipulation Across VLAs"
+        zh: "跨架构动作提速与轨迹重定时",
+        en: "Cross-VLA Speedup & Trajectory Retiming"
       },
       desc: {
-        zh: "我们保留全部示教观测，离线调整动作采样间隔，供不同 VLA 复用。真机评测覆盖 3 个任务、8 个模型。原版和加速版都成功的测试中，平均执行时间缩短 26%。两版全量成功率分别为 68% 和 71%。",
-        en: "We kept every demonstration frame and varied the action sampling intervals offline so different VLAs could share the same targets. Across 3 real-world tasks and 8 models, execution took 26% less time on average in trials where both versions succeeded. Overall success was 68% for the originals and 71% for the accelerated versions."
+        zh: "在 FastForward 中保留全部示教观测，离线调整动作采样间隔并复用共享动作索引，真机 3 任务 12 模型测试中均成功样本平均耗时缩短 26%（全量成功率 68% → 71%）。在双臂供包真机上进一步在关节速度、加速度与夹爪速度约束下迭代 CT 与 TOPP-RA 离线重定时，平均关节角速度由 12.25°/s 提至 21.97°/s；14 轮 140 件测试中 TP2 成功率保持 78%，有效吞吐提升 28%。",
+        en: "In FastForward, we kept all demonstration observations and varied action sampling intervals offline with shared targets; across 3 real-robot tasks and 12 models, execution time dropped by 26% on jointly successful trials (overall success 68% → 71%). For bimanual parcel feeding, we further iterated continuous retiming (CT) and TOPP-RA under joint velocity, acceleration, and gripper speed limits, raising mean joint speed from 12.25°/s to 21.97°/s; over 14 runs (140 parcels), TP2 maintained 78% success while improving effective throughput by 28%."
       },
-      meta: "FastForward · Shared Action Targets"
+      meta: "FastForward · TOPP-RA"
     },
     {
       title: {
