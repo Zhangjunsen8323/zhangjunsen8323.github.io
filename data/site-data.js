@@ -61,9 +61,9 @@ window.SITE_DATA = {
     },
     {
       id: "a1z-conveyor-1118mg",
-      thumbVideo: "assets/demos/a1z-conveyor-1118mg-thumb.mp4?v=20261207e",
-      fullVideo: "assets/demos/a1z-conveyor-1118mg.mp4?v=20261207e",
-      poster: "assets/posters/a1z-conveyor-1118mg.jpg?v=20261207e",
+      thumbVideo: "assets/demos/a1z-conveyor-1118mg-thumb.mp4?v=20261226a",
+      fullVideo: "assets/demos/a1z-conveyor-1118mg.mp4?v=20261226a",
+      poster: "assets/posters/a1z-conveyor-1118mg.jpg?v=20261226a",
       title: {
         zh: "星海图 A1Z · 软硬包混合供包（倍速）",
         en: "Galaxea A1Z · Mixed Parcels (Sped up)"
